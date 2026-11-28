@@ -1,43 +1,43 @@
 [
   {
     "awardingAgency": "Department of Energy",
-    "totalObligated": 250434351459.13,
-    "awardCount": 99
+    "totalObligated": 250432498080.72,
+    "awardCount": 98
   },
   {
     "awardingAgency": "National Aeronautics and Space Administration",
-    "totalObligated": 21897593419.32,
-    "awardCount": 223
+    "totalObligated": 22716250858.32,
+    "awardCount": 224
   },
   {
     "awardingAgency": "Department of Homeland Security",
-    "totalObligated": 7179995215.24,
-    "awardCount": 382
+    "totalObligated": 7165313157.91,
+    "awardCount": 379
   },
   {
     "awardingAgency": "General Services Administration",
-    "totalObligated": 6409740790.42,
-    "awardCount": 9394
+    "totalObligated": 6409302342.39,
+    "awardCount": 11584
   },
   {
     "awardingAgency": "Department of Health and Human Services",
-    "totalObligated": 5069936324.81,
-    "awardCount": 516
+    "totalObligated": 5102691996.81,
+    "awardCount": 518
   },
   {
     "awardingAgency": "Department of Transportation",
-    "totalObligated": 3535169639.79,
-    "awardCount": 234
+    "totalObligated": 3544165351.79,
+    "awardCount": 243
   },
   {
     "awardingAgency": "Department of Veterans Affairs",
-    "totalObligated": 2891018038.49,
-    "awardCount": 706
+    "totalObligated": 2880072014.54,
+    "awardCount": 697
   },
   {
     "awardingAgency": "Department of the Interior",
-    "totalObligated": 1270483889.39,
-    "awardCount": 285
+    "totalObligated": 1270533392.22,
+    "awardCount": 282
   },
   {
     "awardingAgency": "Department of Labor",
@@ -46,8 +46,8 @@
   },
   {
     "awardingAgency": "Department of State",
-    "totalObligated": 911577122.55,
-    "awardCount": 186
+    "totalObligated": 911565348.36,
+    "awardCount": 185
   },
   {
     "awardingAgency": "Department of the Treasury",
@@ -71,13 +71,8 @@
   },
   {
     "awardingAgency": "Environmental Protection Agency",
-    "totalObligated": 336553316.31,
-    "awardCount": 118
-  },
-  {
-    "awardingAgency": "Department of Housing and Urban Development",
-    "totalObligated": 179546892.01,
-    "awardCount": 9
+    "totalObligated": 332568185.49,
+    "awardCount": 116
   },
   {
     "awardingAgency": "Nuclear Regulatory Commission",
@@ -118,6 +113,11 @@
     "awardingAgency": "Consumer Financial Protection Bureau",
     "totalObligated": 21760838.48,
     "awardCount": 4
+  },
+  {
+    "awardingAgency": "Department of Housing and Urban Development",
+    "totalObligated": 20396146.31,
+    "awardCount": 8
   },
   {
     "awardingAgency": "National Archives and Records Administration",
