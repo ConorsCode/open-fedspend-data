@@ -2,7 +2,13 @@
   {
     "recipientName": "NATIONAL TECHNOLOGY & ENGINEERING SOLUTIONS OF SANDIA, LLC",
     "recipientUei": "LUJEPCRRT377",
-    "totalObligated": 44093914875.26,
+    "totalObligated": 44203520945.12,
+    "awardCount": 1
+  },
+  {
+    "recipientName": "LAWRENCE LIVERMORE NATIONAL SECURITY, LLC",
+    "recipientUei": "PM52LCJH72T9",
+    "totalObligated": 42238286341.01,
     "awardCount": 1
   },
   {
@@ -24,9 +30,21 @@
     "awardCount": 1
   },
   {
+    "recipientName": "BATTELLE ENERGY ALLIANCE, LLC",
+    "recipientUei": "HG7XL5RBNX55",
+    "totalObligated": 27187610809.83,
+    "awardCount": 1
+  },
+  {
     "recipientName": "THE REGENTS OF THE UNIVERSITY OF CALIFORNIA",
     "recipientUei": "PKK5TD16N4H1",
     "totalObligated": 20193200569.07,
+    "awardCount": 1
+  },
+  {
+    "recipientName": "HONEYWELL FEDERAL MANUFACTURING & TECHNOLOGIES, LLC",
+    "recipientUei": "DMEGBYTVBQS5",
+    "totalObligated": 18098909897.15,
     "awardCount": 1
   },
   {
@@ -72,6 +90,12 @@
     "awardCount": 3
   },
   {
+    "recipientName": "THE BOEING COMPANY",
+    "recipientUei": "SML4NN2CT556",
+    "totalObligated": 4185403457,
+    "awardCount": 2
+  },
+  {
     "recipientName": "PANTEXAS DETERRENCE, LLC",
     "recipientUei": "SPG7J8395CJ5",
     "totalObligated": 3875509200.38,
@@ -84,28 +108,34 @@
     "awardCount": 1
   },
   {
-    "recipientName": "THE BOEING COMPANY",
-    "recipientUei": "SML4NN2CT556",
-    "totalObligated": 2844683081,
-    "awardCount": 1
-  },
-  {
     "recipientName": "FERMI FORWARD DISCOVERY GROUP, LLC",
     "recipientUei": "VLS6K3EVCMW5",
     "totalObligated": 2683917032.5,
     "awardCount": 1
   },
   {
+    "recipientName": "UNITED CLEANUP OAK RIDGE LLC",
+    "recipientUei": "CM39N6XPQF41",
+    "totalObligated": 2657948950.78,
+    "awardCount": 1
+  },
+  {
     "recipientName": "THE TRUSTEES OF PRINCETON UNIVERSITY",
     "recipientUei": "NJ1YPQXQG7U5",
-    "totalObligated": 2266345525.34,
-    "awardCount": 1
+    "totalObligated": 2278437919,
+    "awardCount": 2
   },
   {
     "recipientName": "BLUE ORIGIN MANUFACTURING, LLC",
     "recipientUei": "RAR2RMTVZYX3",
     "totalObligated": 2192010424.8,
     "awardCount": 1
+  },
+  {
+    "recipientName": "AT&T ENTERPRISES, LLC",
+    "recipientUei": "MX89BGD5FK75",
+    "totalObligated": 2188623756.01,
+    "awardCount": 9
   },
   {
     "recipientName": "BOLLINGER SHIPYARDS LOCKPORT, L.L.C.",
@@ -138,6 +168,12 @@
     "awardCount": 2
   },
   {
+    "recipientName": "DELOITTE CONSULTING LLP",
+    "recipientUei": "CKV2L9GZKJK3",
+    "totalObligated": 1302954033.51,
+    "awardCount": 15
+  },
+  {
     "recipientName": "LEIDOS, INC.",
     "recipientUei": "UE9QJD4KK1L6",
     "totalObligated": 1260446178.89,
@@ -148,12 +184,6 @@
     "recipientUei": "J4TDNRDMRMZ3",
     "totalObligated": 1216944560.98,
     "awardCount": 1
-  },
-  {
-    "recipientName": "DELOITTE CONSULTING LLP",
-    "recipientUei": "CKV2L9GZKJK3",
-    "totalObligated": 1199017574.08,
-    "awardCount": 12
   },
   {
     "recipientName": "IOWA STATE UNIVERSITY OF SCIENCE AND TECHNOLOGY",
@@ -194,14 +224,14 @@
   {
     "recipientName": "LEIDOS BIOMEDICAL RESEARCH INC",
     "recipientUei": "HV8BH9BPG8Y9",
-    "totalObligated": 856372465.65,
-    "awardCount": 3
+    "totalObligated": 861956365.65,
+    "awardCount": 4
   },
   {
     "recipientName": "BOOZ ALLEN HAMILTON INC",
     "recipientUei": "JCBMLGPE6Z71",
-    "totalObligated": 813421655.83,
-    "awardCount": 9
+    "totalObligated": 849015779.23,
+    "awardCount": 11
   },
   {
     "recipientName": "FISHER SAND & GRAVEL CO",
@@ -240,16 +270,16 @@
     "awardCount": 20
   },
   {
-    "recipientName": "AT&T ENTERPRISES, LLC",
-    "recipientUei": "MX89BGD5FK75",
-    "totalObligated": 557658466.97,
-    "awardCount": 7
-  },
-  {
     "recipientName": "RAYTHEON COMPANY",
     "recipientUei": "S7NEKPHEMP26",
     "totalObligated": 536308145.27,
     "awardCount": 6
+  },
+  {
+    "recipientName": "SCIENCE SYSTEMS AND APPLICATIONS, INC.",
+    "recipientUei": "PJ2SP76D3HJ3",
+    "totalObligated": 497006714.77,
+    "awardCount": 1
   },
   {
     "recipientName": "CGI FEDERAL INC.",
@@ -266,8 +296,8 @@
   {
     "recipientName": "AMENTUM SERVICES, INC.",
     "recipientUei": "QEMLRQA7PLG4",
-    "totalObligated": 448980832.95,
-    "awardCount": 136
+    "totalObligated": 448970810.96,
+    "awardCount": 138
   },
   {
     "recipientName": "SPACE EXPLORATION TECHNOLOGIES CORP.",
@@ -318,12 +348,6 @@
     "awardCount": 8
   },
   {
-    "recipientName": "ADAMS AND ASSOCIATES INC",
-    "recipientUei": "HV9FBNEWXMY9",
-    "totalObligated": 313889261.42,
-    "awardCount": 5
-  },
-  {
     "recipientName": "AEROJET ROCKETDYNE, INC.",
     "recipientUei": "MJLVU5WMX9M9",
     "totalObligated": 293237668.42,
@@ -342,16 +366,16 @@
     "awardCount": 1
   },
   {
-    "recipientName": "WESTAT, INC.",
-    "recipientUei": "NVUWAFWQ57S5",
-    "totalObligated": 279579207.63,
-    "awardCount": 6
-  },
-  {
     "recipientName": "CGS ADMINISTRATORS, LLC",
     "recipientUei": "LLNXG14PXPB3",
     "totalObligated": 265871352,
     "awardCount": 1
+  },
+  {
+    "recipientName": "ORACLE HEALTH GOVERNMENT SERVICES, INC.",
+    "recipientUei": "DT2KS3HH5FP5",
+    "totalObligated": 254214695.59,
+    "awardCount": 2
   },
   {
     "recipientName": "PLANET TECHNOLOGIES, INC.",
@@ -372,6 +396,12 @@
     "awardCount": 1
   },
   {
+    "recipientName": "TELEDYNE BROWN ENGINEERING, INC.",
+    "recipientUei": "FBRSJB6V4LW8",
+    "totalObligated": 213886024,
+    "awardCount": 1
+  },
+  {
     "recipientName": "AXIENT LLC",
     "recipientUei": "MHJ2S6K2LKP5",
     "totalObligated": 206276062.07,
@@ -382,6 +412,12 @@
     "recipientUei": "R8KMUKAJRKJ6",
     "totalObligated": 199530734.58,
     "awardCount": 2
+  },
+  {
+    "recipientName": "INSERSO CORPORATION",
+    "recipientUei": "K18HRGF7HW21",
+    "totalObligated": 195348938.81,
+    "awardCount": 1
   },
   {
     "recipientName": "AEP ENERGY INC",
@@ -408,9 +444,21 @@
     "awardCount": 3
   },
   {
+    "recipientName": "FOUR POINTS TECHNOLOGY, L.L.C.",
+    "recipientUei": "H1KHJPJH9R51",
+    "totalObligated": 165959009.98,
+    "awardCount": 15
+  },
+  {
     "recipientName": "VETERANS EZ INFO INC.",
     "recipientUei": "HH52KZGMV2Y6",
     "totalObligated": 157362258.54,
+    "awardCount": 1
+  },
+  {
+    "recipientName": "BLUE ORIGIN, LLC",
+    "recipientUei": "SFKWJAYSTL95",
+    "totalObligated": 155460774.29,
     "awardCount": 1
   },
   {
@@ -418,6 +466,12 @@
     "recipientUei": "DMFWBVTL9324",
     "totalObligated": 148798000,
     "awardCount": 1
+  },
+  {
+    "recipientName": "ADAMS AND ASSOCIATES INC",
+    "recipientUei": "HV9FBNEWXMY9",
+    "totalObligated": 146791766.24,
+    "awardCount": 4
   },
   {
     "recipientName": "LOCKHEED MARTIN CORPORATION",
@@ -440,20 +494,14 @@
   {
     "recipientName": "RESEARCH TRIANGLE INSTITUTE",
     "recipientUei": "JJHCMK4NT5N3",
-    "totalObligated": 136779976.14,
-    "awardCount": 26
+    "totalObligated": 138611664.82,
+    "awardCount": 29
   },
   {
     "recipientName": "ARBOR E & T LLC",
     "recipientUei": "MSYFSPW9KMD3",
     "totalObligated": 136230661.27,
     "awardCount": 2
-  },
-  {
-    "recipientName": "WAGMAN HEAVY CIVIL INC",
-    "recipientUei": "ELA3TZW9DUM5",
-    "totalObligated": 135859946.93,
-    "awardCount": 1
   },
   {
     "recipientName": "VERIZON BUSINESS NETWORK SERVICES LLC",
@@ -483,6 +531,12 @@
     "recipientName": "ADVANCED TECHNOLOGY SYSTEMS COMPANY, INC. (OF VIRGINIA)",
     "recipientUei": "J16ZWJLVHEY5",
     "totalObligated": 114741793.52,
+    "awardCount": 1
+  },
+  {
+    "recipientName": "NATIONAL MARROW DONOR PROGRAM",
+    "recipientUei": "FR89NXNNSDX3",
+    "totalObligated": 114242374.76,
     "awardCount": 1
   },
   {
@@ -528,75 +582,21 @@
     "awardCount": 1
   },
   {
-    "recipientName": "ORACLE HEALTH GOVERNMENT SERVICES, INC.",
-    "recipientUei": "DT2KS3HH5FP5",
-    "totalObligated": 98331838.41,
-    "awardCount": 1
-  },
-  {
     "recipientName": "TECHTRANS INTERNATIONAL INC",
     "recipientUei": "NLEVNRPHWNG9",
     "totalObligated": 98028050.01,
     "awardCount": 1
   },
   {
+    "recipientName": "WESTAT, INC.",
+    "recipientUei": "NVUWAFWQ57S5",
+    "totalObligated": 97709951.63,
+    "awardCount": 5
+  },
+  {
     "recipientName": "ODLE MANAGEMENT GROUP, L.L.C.",
     "recipientUei": "NKU3DN6KB1N4",
     "totalObligated": 97708486.51,
-    "awardCount": 1
-  },
-  {
-    "recipientName": "PCI PRODUCTIONS LLC",
-    "recipientUei": "XSBXAUKZD291",
-    "totalObligated": 94795337.54,
-    "awardCount": 1
-  },
-  {
-    "recipientName": "HEALTHEDGE SOFTWARE, INC.",
-    "recipientUei": "X8D9AX45NVG6",
-    "totalObligated": 93075403.2,
-    "awardCount": 1
-  },
-  {
-    "recipientName": "THE GEO GROUP, INC.",
-    "recipientUei": "JMLKZZ1NL2Z6",
-    "totalObligated": 92789682.17,
-    "awardCount": 2
-  },
-  {
-    "recipientName": "MEDLINE INDUSTRIES, LP",
-    "recipientUei": "DMPAKJ9N9K66",
-    "totalObligated": 87567243.34,
-    "awardCount": 7
-  },
-  {
-    "recipientName": "BLUEWATER FEDERAL SOLUTIONS, INC.",
-    "recipientUei": "C18KUFQ2L6L4",
-    "totalObligated": 86463310.69,
-    "awardCount": 1
-  },
-  {
-    "recipientName": "KPMG LLP",
-    "recipientUei": "MAA3SBSDQVM1",
-    "totalObligated": 85285753.2,
-    "awardCount": 2
-  },
-  {
-    "recipientName": "PALANTIR TECHNOLOGIES INC.",
-    "recipientUei": "FSY4LVSBGWB7",
-    "totalObligated": 83868840.91,
-    "awardCount": 2
-  },
-  {
-    "recipientName": "GEORGIA VOCATIONAL REHABILITATION AGENCY",
-    "recipientUei": "DLM1KL6LJ5M9",
-    "totalObligated": 82152714.33,
-    "awardCount": 1
-  },
-  {
-    "recipientName": "ESA SOUTH, INC.",
-    "recipientUei": "LERTSV4EQKB3",
-    "totalObligated": 81366754.44,
     "awardCount": 1
   }
 ]

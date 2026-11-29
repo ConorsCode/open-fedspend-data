@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-11-28T16:01:41.728Z",
+  "generatedAt": "2026-11-29T16:03:56.243Z",
   "window": {
-    "startDate": "2026-11-22",
-    "endDate": "2026-11-28",
+    "startDate": "2026-11-23",
+    "endDate": "2026-11-29",
     "days": 7
   },
-  "totalAwards": 15626,
-  "totalObligated": 304968353581.71,
-  "totalOutlays": 138403215017.15,
-  "uniqueRecipients": 2721,
+  "totalAwards": 16702,
+  "totalObligated": 399841979724.3,
+  "totalOutlays": 182133002510.07,
+  "uniqueRecipients": 2869,
   "uniqueAgencies": 50,
   "hitPaginationCap": false,
   "source": "https://api.usaspending.gov/api/v2/search/spending_by_award/",
-  "elapsedMs": 50800,
+  "elapsedMs": 54928,
   "notes": [
     "awardAmount is the obligated amount for this award transaction (USAspending \"Award Amount\"), not a contract ceiling/potential value.",
     "totalOutlays is USAspending \"Total Outlays\" — actual dollars disbursed to date against the award, where reported; null when not reported. It is NOT a ceiling or ask price.",

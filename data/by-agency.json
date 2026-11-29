@@ -1,88 +1,88 @@
 [
   {
     "awardingAgency": "Department of Energy",
-    "totalObligated": 250432498080.72,
-    "awardCount": 98
+    "totalObligated": 340731276535.95,
+    "awardCount": 107
   },
   {
     "awardingAgency": "National Aeronautics and Space Administration",
-    "totalObligated": 22716250858.32,
-    "awardCount": 224
+    "totalObligated": 25144462278.94,
+    "awardCount": 234
   },
   {
     "awardingAgency": "Department of Homeland Security",
-    "totalObligated": 7165313157.91,
-    "awardCount": 379
+    "totalObligated": 7444406944.5,
+    "awardCount": 400
   },
   {
     "awardingAgency": "General Services Administration",
-    "totalObligated": 6409302342.39,
-    "awardCount": 11584
+    "totalObligated": 6556458895.67,
+    "awardCount": 12330
   },
   {
     "awardingAgency": "Department of Health and Human Services",
-    "totalObligated": 5102691996.81,
-    "awardCount": 518
-  },
-  {
-    "awardingAgency": "Department of Transportation",
-    "totalObligated": 3544165351.79,
-    "awardCount": 243
+    "totalObligated": 5181416340.56,
+    "awardCount": 664
   },
   {
     "awardingAgency": "Department of Veterans Affairs",
-    "totalObligated": 2880072014.54,
-    "awardCount": 697
+    "totalObligated": 4701930500.94,
+    "awardCount": 762
+  },
+  {
+    "awardingAgency": "Department of Transportation",
+    "totalObligated": 3408305404.86,
+    "awardCount": 242
   },
   {
     "awardingAgency": "Department of the Interior",
-    "totalObligated": 1270533392.22,
-    "awardCount": 282
+    "totalObligated": 1273551232.8,
+    "awardCount": 287
   },
   {
     "awardingAgency": "Department of Labor",
-    "totalObligated": 1251550327.38,
-    "awardCount": 50
+    "totalObligated": 1110739660.62,
+    "awardCount": 49
   },
   {
     "awardingAgency": "Department of State",
-    "totalObligated": 911565348.36,
-    "awardCount": 185
+    "totalObligated": 898186582.71,
+    "awardCount": 177
   },
   {
     "awardingAgency": "Department of the Treasury",
-    "totalObligated": 804321168.62,
-    "awardCount": 76
+    "totalObligated": 806307315.99,
+    "awardCount": 82
   },
   {
     "awardingAgency": "Department of Agriculture",
-    "totalObligated": 700201672.67,
-    "awardCount": 317
+    "totalObligated": 705162023.37,
+    "awardCount": 325
   },
   {
     "awardingAgency": "Department of Justice",
-    "totalObligated": 618006991.44,
-    "awardCount": 616
+    "totalObligated": 703028673.8,
+    "awardCount": 679
   },
   {
     "awardingAgency": "Department of Commerce",
-    "totalObligated": 458757245.15,
-    "awardCount": 59
+    "totalObligated": 461856393.78,
+    "awardCount": 60
   },
   {
     "awardingAgency": "Environmental Protection Agency",
-    "totalObligated": 332568185.49,
-    "awardCount": 116
+    "totalObligated": 333624083.59,
+    "awardCount": 118
+  },
+  {
+    "awardingAgency": "Social Security Administration",
+    "totalObligated": 61653137.69,
+    "awardCount": 19
   },
   {
     "awardingAgency": "Nuclear Regulatory Commission",
     "totalObligated": 51671132.56,
     "awardCount": 9
-  },
-  {
-    "awardingAgency": "Social Security Administration",
-    "totalObligated": 51468713.48,
-    "awardCount": 18
   },
   {
     "awardingAgency": "National Science Foundation",
@@ -116,8 +116,8 @@
   },
   {
     "awardingAgency": "Department of Housing and Urban Development",
-    "totalObligated": 20396146.31,
-    "awardCount": 8
+    "totalObligated": 20690044.31,
+    "awardCount": 9
   },
   {
     "awardingAgency": "National Archives and Records Administration",
@@ -135,14 +135,14 @@
     "awardCount": 7
   },
   {
+    "awardingAgency": "Court Services and Offender Supervision Agency",
+    "totalObligated": 9109127.61,
+    "awardCount": 3
+  },
+  {
     "awardingAgency": "Commodity Futures Trading Commission",
     "totalObligated": 8928319.48,
     "awardCount": 4
-  },
-  {
-    "awardingAgency": "Court Services and Offender Supervision Agency",
-    "totalObligated": 8876041.5,
-    "awardCount": 1
   },
   {
     "awardingAgency": "Small Business Administration",
