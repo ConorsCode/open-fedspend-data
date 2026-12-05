@@ -98,8 +98,8 @@
   {
     "naicsCode": "541511",
     "naicsDescription": "CUSTOM COMPUTER PROGRAMMING SERVICES",
-    "totalObligated": 724268930.34,
-    "awardCount": 80
+    "totalObligated": 723156768.04,
+    "awardCount": 79
   },
   {
     "naicsCode": "518210",
@@ -302,8 +302,8 @@
   {
     "naicsCode": "332999",
     "naicsDescription": "ALL OTHER MISCELLANEOUS FABRICATED METAL PRODUCT MANUFACTURING",
-    "totalObligated": 77975727.77,
-    "awardCount": 97
+    "totalObligated": 77969951.01,
+    "awardCount": 95
   },
   {
     "naicsCode": "336992",
@@ -314,8 +314,8 @@
   {
     "naicsCode": "337214",
     "naicsDescription": "OFFICE FURNITURE (EXCEPT WOOD) MANUFACTURING",
-    "totalObligated": 60158680.81,
-    "awardCount": 161
+    "totalObligated": 60158298.77,
+    "awardCount": 160
   },
   {
     "naicsCode": "339113",
@@ -332,8 +332,8 @@
   {
     "naicsCode": "541620",
     "naicsDescription": "ENVIRONMENTAL CONSULTING SERVICES",
-    "totalObligated": 50785452.85,
-    "awardCount": 50
+    "totalObligated": 50519173.78,
+    "awardCount": 49
   },
   {
     "naicsCode": "561720",
@@ -672,12 +672,6 @@
     "awardCount": 23
   },
   {
-    "naicsCode": "423450",
-    "naicsDescription": "MEDICAL, DENTAL, AND HOSPITAL EQUIPMENT AND SUPPLIES MERCHANT WHOLESALERS",
-    "totalObligated": 11206988.18,
-    "awardCount": 20
-  },
-  {
     "naicsCode": "611513",
     "naicsDescription": "APPRENTICESHIP TRAINING",
     "totalObligated": 11177280.43,
@@ -688,6 +682,12 @@
     "naicsDescription": "LANDSCAPING SERVICES",
     "totalObligated": 10879840.06,
     "awardCount": 27
+  },
+  {
+    "naicsCode": "423450",
+    "naicsDescription": "MEDICAL, DENTAL, AND HOSPITAL EQUIPMENT AND SUPPLIES MERCHANT WHOLESALERS",
+    "totalObligated": 10103901.17,
+    "awardCount": 19
   },
   {
     "naicsCode": "532490",
@@ -764,8 +764,8 @@
   {
     "naicsCode": "493110",
     "naicsDescription": "GENERAL WAREHOUSING AND STORAGE",
-    "totalObligated": 8086280.1,
-    "awardCount": 12
+    "totalObligated": 8060390.61,
+    "awardCount": 11
   },
   {
     "naicsCode": "541940",
@@ -1016,14 +1016,14 @@
   {
     "naicsCode": "314999",
     "naicsDescription": "ALL OTHER MISCELLANEOUS TEXTILE PRODUCT MILLS",
-    "totalObligated": 2754248.97,
-    "awardCount": 18
+    "totalObligated": 2754201.09,
+    "awardCount": 17
   },
   {
     "naicsCode": "332216",
     "naicsDescription": "SAW BLADE AND HANDTOOL MANUFACTURING",
-    "totalObligated": 2637927,
-    "awardCount": 168
+    "totalObligated": 2631994.11,
+    "awardCount": 156
   },
   {
     "naicsCode": "339116",
@@ -1160,8 +1160,8 @@
   {
     "naicsCode": "339940",
     "naicsDescription": "OFFICE SUPPLIES (EXCEPT PAPER) MANUFACTURING",
-    "totalObligated": 1615451.15,
-    "awardCount": 807
+    "totalObligated": 1611970.19,
+    "awardCount": 795
   },
   {
     "naicsCode": "311999",
@@ -1172,8 +1172,8 @@
   {
     "naicsCode": "334112",
     "naicsDescription": "COMPUTER STORAGE DEVICE MANUFACTURING",
-    "totalObligated": 1597451.25,
-    "awardCount": 2
+    "totalObligated": 1596041.25,
+    "awardCount": 1
   },
   {
     "naicsCode": "339114",
@@ -1190,8 +1190,8 @@
   {
     "naicsCode": "444110",
     "naicsDescription": "HOME CENTERS",
-    "totalObligated": 1398865.57,
-    "awardCount": 1355
+    "totalObligated": 1364056.57,
+    "awardCount": 1350
   },
   {
     "naicsCode": "334513",
@@ -1358,8 +1358,8 @@
   {
     "naicsCode": "332510",
     "naicsDescription": "HARDWARE MANUFACTURING",
-    "totalObligated": 776841.53,
-    "awardCount": 537
+    "totalObligated": 738806.48,
+    "awardCount": 441
   },
   {
     "naicsCode": "623220",
@@ -1428,16 +1428,16 @@
     "awardCount": 1
   },
   {
-    "naicsCode": "423850",
-    "naicsDescription": "SERVICE ESTABLISHMENT EQUIPMENT AND SUPPLIES MERCHANT WHOLESALERS",
-    "totalObligated": 555534.17,
-    "awardCount": 1355
-  },
-  {
     "naicsCode": "561920",
     "naicsDescription": "CONVENTION AND TRADE SHOW ORGANIZERS",
     "totalObligated": 538745.9,
     "awardCount": 5
+  },
+  {
+    "naicsCode": "423850",
+    "naicsDescription": "SERVICE ESTABLISHMENT EQUIPMENT AND SUPPLIES MERCHANT WHOLESALERS",
+    "totalObligated": 533985.89,
+    "awardCount": 1313
   },
   {
     "naicsCode": "333517",
@@ -1452,16 +1452,16 @@
     "awardCount": 2
   },
   {
-    "naicsCode": "493190",
-    "naicsDescription": "OTHER WAREHOUSING AND STORAGE",
-    "totalObligated": 498369.83,
-    "awardCount": 190
-  },
-  {
     "naicsCode": "813312",
     "naicsDescription": "ENVIRONMENT, CONSERVATION AND WILDLIFE ORGANIZATIONS",
     "totalObligated": 497345,
     "awardCount": 2
+  },
+  {
+    "naicsCode": "493190",
+    "naicsDescription": "OTHER WAREHOUSING AND STORAGE",
+    "totalObligated": 491524.99,
+    "awardCount": 175
   },
   {
     "naicsCode": "624229",
@@ -1524,16 +1524,16 @@
     "awardCount": 1
   },
   {
-    "naicsCode": "453210",
-    "naicsDescription": "OFFICE SUPPLIES AND STATIONERY STORES",
-    "totalObligated": 376547.68,
-    "awardCount": 791
-  },
-  {
     "naicsCode": "562119",
     "naicsDescription": "OTHER WASTE COLLECTION",
     "totalObligated": 362021,
     "awardCount": 1
+  },
+  {
+    "naicsCode": "453210",
+    "naicsDescription": "OFFICE SUPPLIES AND STATIONERY STORES",
+    "totalObligated": 350373.96,
+    "awardCount": 777
   },
   {
     "naicsCode": "333316",
@@ -1734,12 +1734,6 @@
     "awardCount": 2
   },
   {
-    "naicsCode": "322230",
-    "naicsDescription": "STATIONERY PRODUCT MANUFACTURING",
-    "totalObligated": 223888.12,
-    "awardCount": 462
-  },
-  {
     "naicsCode": "336999",
     "naicsDescription": "ALL OTHER TRANSPORTATION EQUIPMENT MANUFACTURING",
     "totalObligated": 222206,
@@ -1840,6 +1834,12 @@
     "naicsDescription": "PETROLEUM AND PETROLEUM PRODUCTS MERCHANT WHOLESALERS (EXCEPT BULK STATIONS AND TERMINALS)",
     "totalObligated": 182704.73,
     "awardCount": 2
+  },
+  {
+    "naicsCode": "322230",
+    "naicsDescription": "STATIONERY PRODUCT MANUFACTURING",
+    "totalObligated": 181312.5,
+    "awardCount": 374
   },
   {
     "naicsCode": "813110",
@@ -2126,8 +2126,8 @@
   {
     "naicsCode": "322211",
     "naicsDescription": "CORRUGATED AND SOLID FIBER BOX MANUFACTURING",
-    "totalObligated": 70775.64,
-    "awardCount": 16
+    "totalObligated": 70270.36,
+    "awardCount": 15
   },
   {
     "naicsCode": "332618",
@@ -2274,16 +2274,16 @@
     "awardCount": 1
   },
   {
-    "naicsCode": "423710",
-    "naicsDescription": "HARDWARE MERCHANT WHOLESALERS",
-    "totalObligated": 44914.4,
-    "awardCount": 38
-  },
-  {
     "naicsCode": "516110",
     "naicsDescription": "RADIO BROADCASTING STATIONS",
     "totalObligated": 41280,
     "awardCount": 1
+  },
+  {
+    "naicsCode": "423710",
+    "naicsDescription": "HARDWARE MERCHANT WHOLESALERS",
+    "totalObligated": 41064.07,
+    "awardCount": 36
   },
   {
     "naicsCode": "325180",
@@ -2320,12 +2320,6 @@
     "naicsDescription": "OTHER ENGINE EQUIPMENT MANUFACTURING",
     "totalObligated": 36650.4,
     "awardCount": 1
-  },
-  {
-    "naicsCode": "325612",
-    "naicsDescription": "POLISH AND OTHER SANITATION GOOD MANUFACTURING",
-    "totalObligated": 36213.4,
-    "awardCount": 32
   },
   {
     "naicsCode": "621391",
@@ -2424,6 +2418,12 @@
     "awardCount": 1
   },
   {
+    "naicsCode": "325612",
+    "naicsDescription": "POLISH AND OTHER SANITATION GOOD MANUFACTURING",
+    "totalObligated": 23760.07,
+    "awardCount": 26
+  },
+  {
     "naicsCode": "561740",
     "naicsDescription": "CARPET AND UPHOLSTERY CLEANING SERVICES",
     "totalObligated": 23500,
@@ -2516,8 +2516,8 @@
   {
     "naicsCode": "323116",
     "naicsDescription": "MANIFOLD BUSINESS FORMS PRINTING",
-    "totalObligated": 15964.63,
-    "awardCount": 34
+    "totalObligated": 15839.7,
+    "awardCount": 32
   },
   {
     "naicsCode": "811198",
@@ -2720,8 +2720,8 @@
   {
     "naicsCode": "313110",
     "naicsDescription": "FIBER, YARN, AND THREAD MILLS",
-    "totalObligated": 1639.34,
-    "awardCount": 5
+    "totalObligated": 1463.34,
+    "awardCount": 4
   },
   {
     "naicsCode": "335210",
