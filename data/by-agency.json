@@ -1,217 +1,237 @@
 [
   {
     "awardingAgency": "National Aeronautics and Space Administration",
-    "totalObligated": 9395138924.83,
-    "awardCount": 140
+    "totalObligated": 13902068747.87,
+    "awardCount": 163
   },
   {
     "awardingAgency": "Department of Homeland Security",
-    "totalObligated": 5640955199.12,
-    "awardCount": 322
-  },
-  {
-    "awardingAgency": "General Services Administration",
-    "totalObligated": 5387919799.06,
-    "awardCount": 8258
+    "totalObligated": 7098876116.87,
+    "awardCount": 409
   },
   {
     "awardingAgency": "Department of Transportation",
-    "totalObligated": 4415865080.89,
-    "awardCount": 172
+    "totalObligated": 4315403778.41,
+    "awardCount": 220
   },
   {
     "awardingAgency": "Department of Energy",
-    "totalObligated": 2944250622.82,
-    "awardCount": 91
+    "totalObligated": 3960934234.26,
+    "awardCount": 106
   },
   {
-    "awardingAgency": "Department of Veterans Affairs",
-    "totalObligated": 1420800467.88,
-    "awardCount": 577
-  },
-  {
-    "awardingAgency": "Department of Health and Human Services",
-    "totalObligated": 1392396889.24,
-    "awardCount": 248
-  },
-  {
-    "awardingAgency": "Department of Justice",
-    "totalObligated": 1318034938.31,
-    "awardCount": 528
-  },
-  {
-    "awardingAgency": "Department of Agriculture",
-    "totalObligated": 788215290.63,
-    "awardCount": 249
-  },
-  {
-    "awardingAgency": "Department of the Interior",
-    "totalObligated": 705896357.75,
-    "awardCount": 269
-  },
-  {
-    "awardingAgency": "Department of State",
-    "totalObligated": 677314673.74,
-    "awardCount": 122
+    "awardingAgency": "General Services Administration",
+    "totalObligated": 3045416108.34,
+    "awardCount": 10616
   },
   {
     "awardingAgency": "Department of the Treasury",
-    "totalObligated": 338223142.3,
-    "awardCount": 80
+    "totalObligated": 1168988588.11,
+    "awardCount": 116
   },
   {
-    "awardingAgency": "Department of Labor",
-    "totalObligated": 305493798.45,
-    "awardCount": 28
+    "awardingAgency": "Department of Health and Human Services",
+    "totalObligated": 1134614453.77,
+    "awardCount": 328
   },
   {
-    "awardingAgency": "Department of Education",
-    "totalObligated": 265691011.11,
-    "awardCount": 14
+    "awardingAgency": "Department of Agriculture",
+    "totalObligated": 906153652.68,
+    "awardCount": 462
+  },
+  {
+    "awardingAgency": "Department of State",
+    "totalObligated": 839460610.08,
+    "awardCount": 177
   },
   {
     "awardingAgency": "Department of Commerce",
-    "totalObligated": 243034418.79,
-    "awardCount": 72
+    "totalObligated": 712558416.26,
+    "awardCount": 100
   },
   {
-    "awardingAgency": "Nuclear Regulatory Commission",
-    "totalObligated": 171766039.69,
-    "awardCount": 6
+    "awardingAgency": "Department of Veterans Affairs",
+    "totalObligated": 710312831.68,
+    "awardCount": 724
   },
   {
-    "awardingAgency": "National Science Foundation",
-    "totalObligated": 108967339.27,
-    "awardCount": 3
+    "awardingAgency": "Department of Labor",
+    "totalObligated": 626869192.28,
+    "awardCount": 39
+  },
+  {
+    "awardingAgency": "Department of Education",
+    "totalObligated": 604435479.15,
+    "awardCount": 15
+  },
+  {
+    "awardingAgency": "Department of Justice",
+    "totalObligated": 591931202.48,
+    "awardCount": 698
+  },
+  {
+    "awardingAgency": "Department of the Interior",
+    "totalObligated": 359917838.33,
+    "awardCount": 304
   },
   {
     "awardingAgency": "Environmental Protection Agency",
-    "totalObligated": 106782393.46,
-    "awardCount": 55
+    "totalObligated": 243833407.67,
+    "awardCount": 89
+  },
+  {
+    "awardingAgency": "Nuclear Regulatory Commission",
+    "totalObligated": 161040990.2,
+    "awardCount": 15
+  },
+  {
+    "awardingAgency": "Pension Benefit Guaranty Corporation",
+    "totalObligated": 132225192.94,
+    "awardCount": 4
   },
   {
     "awardingAgency": "Federal Trade Commission",
-    "totalObligated": 99799492.42,
+    "totalObligated": 98046382.11,
     "awardCount": 5
   },
   {
     "awardingAgency": "Securities and Exchange Commission",
-    "totalObligated": 45503487.09,
-    "awardCount": 3
-  },
-  {
-    "awardingAgency": "Federal Communications Commission",
-    "totalObligated": 19414906.9,
-    "awardCount": 1
-  },
-  {
-    "awardingAgency": "Department of Housing and Urban Development",
-    "totalObligated": 17105796.53,
+    "totalObligated": 63933335.7,
     "awardCount": 9
   },
   {
     "awardingAgency": "Agency for International Development",
-    "totalObligated": 16860806.23,
-    "awardCount": 2
+    "totalObligated": 32248690,
+    "awardCount": 1
+  },
+  {
+    "awardingAgency": "Department of Housing and Urban Development",
+    "totalObligated": 15939161.47,
+    "awardCount": 11
+  },
+  {
+    "awardingAgency": "National Science Foundation",
+    "totalObligated": 9754281.54,
+    "awardCount": 4
   },
   {
     "awardingAgency": "U.S. International Development Finance Corporation",
-    "totalObligated": 13842547.2,
-    "awardCount": 6
-  },
-  {
-    "awardingAgency": "Social Security Administration",
-    "totalObligated": 12644769.66,
-    "awardCount": 7
-  },
-  {
-    "awardingAgency": "Pension Benefit Guaranty Corporation",
-    "totalObligated": 7001920,
-    "awardCount": 2
-  },
-  {
-    "awardingAgency": "Export-Import Bank of the United States",
-    "totalObligated": 5196555.75,
-    "awardCount": 6
+    "totalObligated": 8764219.49,
+    "awardCount": 5
   },
   {
     "awardingAgency": "Government Accountability Office",
-    "totalObligated": 4596426.83,
-    "awardCount": 8
+    "totalObligated": 7620254.09,
+    "awardCount": 7
+  },
+  {
+    "awardingAgency": "Social Security Administration",
+    "totalObligated": 6279418.93,
+    "awardCount": 15
+  },
+  {
+    "awardingAgency": "National Archives and Records Administration",
+    "totalObligated": 6174774.04,
+    "awardCount": 6
   },
   {
     "awardingAgency": "Millennium Challenge Corporation",
-    "totalObligated": 4283007.32,
-    "awardCount": 2
-  },
-  {
-    "awardingAgency": "Smithsonian Institution",
-    "totalObligated": 4224017.62,
-    "awardCount": 12
-  },
-  {
-    "awardingAgency": "Court Services and Offender Supervision Agency",
-    "totalObligated": 3623257.21,
+    "totalObligated": 4770697.34,
     "awardCount": 3
   },
   {
     "awardingAgency": "National Transportation Safety Board",
-    "totalObligated": 2555900.29,
-    "awardCount": 1
-  },
-  {
-    "awardingAgency": "National Archives and Records Administration",
-    "totalObligated": 2076009,
-    "awardCount": 4
-  },
-  {
-    "awardingAgency": "Department of Defense",
-    "totalObligated": 1867440.71,
-    "awardCount": 1
-  },
-  {
-    "awardingAgency": "Commodity Futures Trading Commission",
-    "totalObligated": 1659625.19,
+    "totalObligated": 2828511.42,
     "awardCount": 2
   },
   {
-    "awardingAgency": "Executive Office of the President",
-    "totalObligated": 1631737.09,
-    "awardCount": 3
-  },
-  {
-    "awardingAgency": "Consumer Financial Protection Bureau",
-    "totalObligated": 498444.16,
-    "awardCount": 3
-  },
-  {
     "awardingAgency": "U.S. Agency for Global Media",
-    "totalObligated": 493285.49,
+    "totalObligated": 2099847.54,
+    "awardCount": 9
+  },
+  {
+    "awardingAgency": "Department of Defense",
+    "totalObligated": 1867594.1,
+    "awardCount": 2
+  },
+  {
+    "awardingAgency": "Commodity Futures Trading Commission",
+    "totalObligated": 1816650.19,
+    "awardCount": 3
+  },
+  {
+    "awardingAgency": "Executive Office of the President",
+    "totalObligated": 1642838.09,
     "awardCount": 5
   },
   {
-    "awardingAgency": "National Gallery of Art",
-    "totalObligated": 475255.86,
-    "awardCount": 4
+    "awardingAgency": "Smithsonian Institution",
+    "totalObligated": 1312007.07,
+    "awardCount": 5
   },
   {
     "awardingAgency": "District of Columbia Courts",
-    "totalObligated": 329605.04,
-    "awardCount": 5
+    "totalObligated": 1065374.71,
+    "awardCount": 7
   },
   {
-    "awardingAgency": "Consumer Product Safety Commission",
-    "totalObligated": 291614.3,
-    "awardCount": 8
+    "awardingAgency": "Federal Communications Commission",
+    "totalObligated": 726076.74,
+    "awardCount": 1
   },
   {
-    "awardingAgency": "Merit Systems Protection Board",
-    "totalObligated": 283437.32,
+    "awardingAgency": "Export-Import Bank of the United States",
+    "totalObligated": 547753,
     "awardCount": 4
   },
   {
-    "awardingAgency": "Corporation for National and Community Service",
-    "totalObligated": 173350.52,
+    "awardingAgency": "National Gallery of Art",
+    "totalObligated": 418136.17,
+    "awardCount": 2
+  },
+  {
+    "awardingAgency": "Court Services and Offender Supervision Agency",
+    "totalObligated": 343074.21,
+    "awardCount": 2
+  },
+  {
+    "awardingAgency": "National Labor Relations Board",
+    "totalObligated": 276063.67,
+    "awardCount": 1
+  },
+  {
+    "awardingAgency": "Peace Corps",
+    "totalObligated": 273701.69,
+    "awardCount": 3
+  },
+  {
+    "awardingAgency": "Railroad Retirement Board",
+    "totalObligated": 105251.61,
+    "awardCount": 1
+  },
+  {
+    "awardingAgency": "Consumer Financial Protection Bureau",
+    "totalObligated": 84883.6,
+    "awardCount": 2
+  },
+  {
+    "awardingAgency": "Merit Systems Protection Board",
+    "totalObligated": 82279.4,
+    "awardCount": 1
+  },
+  {
+    "awardingAgency": "Small Business Administration",
+    "totalObligated": 77780.5,
+    "awardCount": 1
+  },
+  {
+    "awardingAgency": "Office of Personnel Management",
+    "totalObligated": 44868,
+    "awardCount": 1
+  },
+  {
+    "awardingAgency": "Consumer Product Safety Commission",
+    "totalObligated": 19200,
     "awardCount": 1
   }
 ]
