@@ -84,15 +84,15 @@
     "awardCount": 5
   },
   {
-    "recipientName": "THE LELAND STANFORD JUNIOR UNIVERSITY",
-    "recipientUei": "HJD6G4D6TJY5",
-    "totalObligated": 15268335369.3,
-    "awardCount": 2
-  },
-  {
     "recipientName": "FLUOR MARINE PROPULSION, LLC",
     "recipientUei": "CWHMVCX7K1N6",
     "totalObligated": 15138428894.72,
+    "awardCount": 1
+  },
+  {
+    "recipientName": "THE LELAND STANFORD JUNIOR UNIVERSITY",
+    "recipientUei": "HJD6G4D6TJY5",
+    "totalObligated": 15135731539.3,
     "awardCount": 1
   },
   {
@@ -116,8 +116,8 @@
   {
     "recipientName": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
     "recipientUei": "YC1YP79BFD19",
-    "totalObligated": 4661030613.98,
-    "awardCount": 30
+    "totalObligated": 4104944025.44,
+    "awardCount": 24
   },
   {
     "recipientName": "PANTEXAS DETERRENCE, LLC",
@@ -146,20 +146,8 @@
   {
     "recipientName": "GENERAL DYNAMICS INFORMATION TECHNOLOGY, INC.",
     "recipientUei": "SMNWM6HN79X5",
-    "totalObligated": 3199583010.27,
-    "awardCount": 32
-  },
-  {
-    "recipientName": "LEIDOS, INC.",
-    "recipientUei": "MYKLJHTX3MM7",
-    "totalObligated": 3169964395.97,
-    "awardCount": 17
-  },
-  {
-    "recipientName": "PERATON INC.",
-    "recipientUei": "ZBPQEJVECCT4",
-    "totalObligated": 2783357244.28,
-    "awardCount": 15
+    "totalObligated": 2789511189.68,
+    "awardCount": 18
   },
   {
     "recipientName": "FERMI FORWARD DISCOVERY GROUP, LLC",
@@ -204,16 +192,22 @@
     "awardCount": 1
   },
   {
-    "recipientName": "BOOZ ALLEN HAMILTON INC",
-    "recipientUei": "JCBMLGPE6Z71",
-    "totalObligated": 2126585620.82,
-    "awardCount": 29
+    "recipientName": "PERATON INC.",
+    "recipientUei": "ZBPQEJVECCT4",
+    "totalObligated": 2036634638.66,
+    "awardCount": 9
   },
   {
     "recipientName": "HANFORD TANK WASTE OPERATIONS & CLOSURE, LLC",
     "recipientUei": "S3NQNFD3YS43",
     "totalObligated": 1981320767.1,
     "awardCount": 1
+  },
+  {
+    "recipientName": "LEIDOS, INC.",
+    "recipientUei": "MYKLJHTX3MM7",
+    "totalObligated": 1850346948.83,
+    "awardCount": 10
   },
   {
     "recipientName": "NORTHROP GRUMMAN SYSTEMS CORPORATION",
@@ -236,50 +230,20 @@
   {
     "recipientName": "THE JOHNS HOPKINS UNIVERSITY APPLIED PHYSICS LABORATORY LLC",
     "recipientUei": "C1HBCJ9RMBV3",
-    "totalObligated": 1560489133.03,
-    "awardCount": 11
+    "totalObligated": 1464573223.03,
+    "awardCount": 5
   },
   {
-    "recipientName": "CGI FEDERAL INC.",
-    "recipientUei": "TRKEP1HEBNS5",
-    "totalObligated": 1553549503.94,
-    "awardCount": 18
-  },
-  {
-    "recipientName": "DELOITTE CONSULTING LLP",
-    "recipientUei": "CKV2L9GZKJK3",
-    "totalObligated": 1348343181.36,
-    "awardCount": 22
-  },
-  {
-    "recipientName": "CSI AVIATION, INC",
-    "recipientUei": "D5BNEHB3UL89",
-    "totalObligated": 1346151688,
-    "awardCount": 1
-  },
-  {
-    "recipientName": "LOCKHEED MARTIN CORPORATION",
-    "recipientUei": "LXKGXB75YKY6",
-    "totalObligated": 1279841213.47,
-    "awardCount": 4
-  },
-  {
-    "recipientName": "ACCENTURE FEDERAL SERVICES LLC",
-    "recipientUei": "C47BNA8GM833",
-    "totalObligated": 1255368425.72,
-    "awardCount": 21
+    "recipientName": "BOOZ ALLEN HAMILTON INC",
+    "recipientUei": "JCBMLGPE6Z71",
+    "totalObligated": 1268236240.11,
+    "awardCount": 15
   },
   {
     "recipientName": "AMENTUM SERVICES, INC.",
     "recipientUei": "QEMLRQA7PLG4",
-    "totalObligated": 1228332042.36,
-    "awardCount": 158
-  },
-  {
-    "recipientName": "CENTRAL PLATEAU CLEANUP COMPANY, LLC",
-    "recipientUei": "J4TDNRDMRMZ3",
-    "totalObligated": 1216944560.98,
-    "awardCount": 1
+    "totalObligated": 1197923172.99,
+    "awardCount": 39
   },
   {
     "recipientName": "IOWA STATE UNIVERSITY OF SCIENCE AND TECHNOLOGY",
@@ -288,22 +252,10 @@
     "awardCount": 1
   },
   {
-    "recipientName": "LEIDOS BIOMEDICAL RESEARCH INC",
-    "recipientUei": "HV8BH9BPG8Y9",
-    "totalObligated": 1090604669.54,
-    "awardCount": 5
-  },
-  {
-    "recipientName": "CACI, INC. - FEDERAL",
-    "recipientUei": "N3PBJAVNKF61",
-    "totalObligated": 1085698735.76,
-    "awardCount": 3
-  },
-  {
-    "recipientName": "SCIENCE APPLICATIONS INTERNATIONAL CORPORATION",
-    "recipientUei": "MMLKPW9JLX64",
-    "totalObligated": 1065149947.52,
-    "awardCount": 20
+    "recipientName": "ACCENTURE FEDERAL SERVICES LLC",
+    "recipientUei": "C47BNA8GM833",
+    "totalObligated": 1061462167,
+    "awardCount": 13
   },
   {
     "recipientName": "GENERAL ATOMICS AERONAUTICAL SYSTEMS, INC.",
@@ -318,10 +270,22 @@
     "awardCount": 4
   },
   {
+    "recipientName": "CACI, INC. - FEDERAL",
+    "recipientUei": "N3PBJAVNKF61",
+    "totalObligated": 988913957.36,
+    "awardCount": 1
+  },
+  {
+    "recipientName": "LEIDOS BIOMEDICAL RESEARCH INC",
+    "recipientUei": "HV8BH9BPG8Y9",
+    "totalObligated": 972864033.54,
+    "awardCount": 3
+  },
+  {
     "recipientName": "KBR WYLE SERVICES, LLC",
     "recipientUei": "HYBLSJAMM2F4",
-    "totalObligated": 961773591.01,
-    "awardCount": 16
+    "totalObligated": 961071221.71,
+    "awardCount": 14
   },
   {
     "recipientName": "ISOTEK SYSTEMS, LLC",
@@ -330,22 +294,16 @@
     "awardCount": 1
   },
   {
-    "recipientName": "L3HARRIS TECHNOLOGIES, INC.",
-    "recipientUei": "TZ67YHER84V7",
-    "totalObligated": 927536001.85,
-    "awardCount": 6
-  },
-  {
     "recipientName": "HII MISSION TECHNOLOGIES CORP",
     "recipientUei": "G5H7HWC4L2R5",
     "totalObligated": 914710823,
     "awardCount": 1
   },
   {
-    "recipientName": "THE MITRE CORPORATION",
-    "recipientUei": "DMHDNDCPWUD1",
-    "totalObligated": 835410487.75,
-    "awardCount": 9
+    "recipientName": "LOCKHEED MARTIN CORPORATION",
+    "recipientUei": "LXKGXB75YKY6",
+    "totalObligated": 778021745.47,
+    "awardCount": 3
   },
   {
     "recipientName": "ROHDE & SCHWARZ USA, INC.",
@@ -360,27 +318,15 @@
     "awardCount": 1
   },
   {
-    "recipientName": "PTSI MANAGED SERVICES INC",
-    "recipientUei": "V6HHNX7LE717",
-    "totalObligated": 735295922.72,
-    "awardCount": 1
+    "recipientName": "CGI FEDERAL INC.",
+    "recipientUei": "TRKEP1HEBNS5",
+    "totalObligated": 728484056.86,
+    "awardCount": 13
   },
   {
     "recipientName": "AMENTUM SPACEPORT LLC",
     "recipientUei": "KA18WLGL1NQ5",
     "totalObligated": 673742474.04,
-    "awardCount": 1
-  },
-  {
-    "recipientName": "PAE GOVERNMENT SERVICES, INC.",
-    "recipientUei": "JENBF1KKWZ93",
-    "totalObligated": 661395614.2,
-    "awardCount": 3
-  },
-  {
-    "recipientName": "CLARK CONSTRUCTION GROUP LLC",
-    "recipientUei": "QQBXQR679KM9",
-    "totalObligated": 618647042.58,
     "awardCount": 1
   },
   {
@@ -392,20 +338,14 @@
   {
     "recipientName": "NELNET SERVICING LLC",
     "recipientUei": "MNXKQ62J7AE8",
-    "totalObligated": 600047923.51,
-    "awardCount": 3
+    "totalObligated": 547819620.37,
+    "awardCount": 2
   },
   {
-    "recipientName": "SALIENT CRGT, INC.",
-    "recipientUei": "Q5LJNF15T2R5",
-    "totalObligated": 572417427.59,
-    "awardCount": 4
-  },
-  {
-    "recipientName": "MANAGEMENT & TRAINING CORPORATION",
-    "recipientUei": "G58ZEJ7HJGM1",
-    "totalObligated": 514912461.74,
-    "awardCount": 7
+    "recipientName": "DELOITTE CONSULTING LLP",
+    "recipientUei": "CKV2L9GZKJK3",
+    "totalObligated": 502117595.66,
+    "awardCount": 13
   },
   {
     "recipientName": "SCIENCE SYSTEMS AND APPLICATIONS, INC.",
@@ -414,22 +354,16 @@
     "awardCount": 1
   },
   {
-    "recipientName": "SOUTHWEST RESEARCH INSTITUTE",
-    "recipientUei": "PB11V1KH3KV4",
-    "totalObligated": 484833335.66,
-    "awardCount": 6
+    "recipientName": "L3HARRIS TECHNOLOGIES, INC.",
+    "recipientUei": "JEGFV3LWEJH7",
+    "totalObligated": 474488240.85,
+    "awardCount": 5
   },
   {
-    "recipientName": "TRAX INTERNATIONAL CORPORATION",
-    "recipientUei": "XDC4K4U6LDK6",
-    "totalObligated": 479859218.2,
+    "recipientName": "PAE GOVERNMENT SERVICES, INC.",
+    "recipientUei": "JENBF1KKWZ93",
+    "totalObligated": 467529409.33,
     "awardCount": 2
-  },
-  {
-    "recipientName": "SOUTHERN OHIO CLEANUP COMPANY LLC",
-    "recipientUei": "NYYVB7U3D766",
-    "totalObligated": 471905154.32,
-    "awardCount": 1
   },
   {
     "recipientName": "AERODYNE-SGT ENGINEERING SERVICES, LLC",
@@ -438,16 +372,16 @@
     "awardCount": 1
   },
   {
+    "recipientName": "SOUTHWEST RESEARCH INSTITUTE",
+    "recipientUei": "PB11V1KH3KV4",
+    "totalObligated": 439268184.39,
+    "awardCount": 3
+  },
+  {
     "recipientName": "INSTITUTO NACIONAL DE TECNICA AEROESPACIAL ESTEBAN TERRADAS MDE",
     "recipientUei": "N6NUKR3PL2L5",
     "totalObligated": 426967379.14,
     "awardCount": 2
-  },
-  {
-    "recipientName": "KARSUN SOLUTIONS LLC",
-    "recipientUei": "WTERVPLW2SS6",
-    "totalObligated": 426563816.08,
-    "awardCount": 5
   },
   {
     "recipientName": "INDRA AIR TRAFFIC, INC.",
@@ -460,18 +394,6 @@
     "recipientUei": "H6WGLRDCU6D8",
     "totalObligated": 388144068.93,
     "awardCount": 2
-  },
-  {
-    "recipientName": "MAXIMUS FEDERAL SERVICES, INC.",
-    "recipientUei": "TREKW6J3QSF5",
-    "totalObligated": 376506641.74,
-    "awardCount": 2
-  },
-  {
-    "recipientName": "KRATOS S2, INC",
-    "recipientUei": "D7GMZLLJLXB3",
-    "totalObligated": 373003573.39,
-    "awardCount": 1
   },
   {
     "recipientName": "SURATECH LLC",
@@ -488,8 +410,8 @@
   {
     "recipientName": "HENSEL PHELPS CONSTRUCTION CO.",
     "recipientUei": "KC87NGP2E9N7",
-    "totalObligated": 349908143,
-    "awardCount": 2
+    "totalObligated": 343816509,
+    "awardCount": 1
   },
   {
     "recipientName": "SPACE NETWORK SOLUTIONS LLC",
@@ -504,28 +426,10 @@
     "awardCount": 1
   },
   {
-    "recipientName": "CADDELL CONSTRUCTION CO. (DE), LLC",
-    "recipientUei": "ELJMJND6DDF3",
-    "totalObligated": 329313470.98,
-    "awardCount": 1
-  },
-  {
-    "recipientName": "ADAMS AND ASSOCIATES INC",
-    "recipientUei": "HV9FBNEWXMY9",
-    "totalObligated": 316501674.56,
-    "awardCount": 8
-  },
-  {
     "recipientName": "LINQUEST CORPORATION",
     "recipientUei": "HQBRRJBLDQ37",
     "totalObligated": 312928166.65,
     "awardCount": 5
-  },
-  {
-    "recipientName": "BAE SYSTEMS SPACE & MISSION SYSTEMS INC.",
-    "recipientUei": "C8ZLJ61YJ528",
-    "totalObligated": 311203588,
-    "awardCount": 2
   },
   {
     "recipientName": "APOGEE ENGINEERING, LLC",
@@ -536,8 +440,14 @@
   {
     "recipientName": "THE AEROSPACE CORPORATION",
     "recipientUei": "YA8LJBJCND19",
-    "totalObligated": 301771544.05,
-    "awardCount": 17
+    "totalObligated": 300289594.51,
+    "awardCount": 15
+  },
+  {
+    "recipientName": "MANAGEMENT & TRAINING CORPORATION",
+    "recipientUei": "G58ZEJ7HJGM1",
+    "totalObligated": 291405949.62,
+    "awardCount": 5
   },
   {
     "recipientName": "THE REGENTS OF THE UNIVERSITY OF COLORADO",
@@ -546,10 +456,10 @@
     "awardCount": 6
   },
   {
-    "recipientName": "TETRA TECH, INC.",
-    "recipientUei": "LMRMKLLL3LG5",
-    "totalObligated": 287137030.82,
-    "awardCount": 19
+    "recipientName": "KARSUN SOLUTIONS LLC",
+    "recipientUei": "WTERVPLW2SS6",
+    "totalObligated": 277911941.63,
+    "awardCount": 2
   },
   {
     "recipientName": "MITCHELL VANTAGE SYSTEMS LLC",
@@ -564,22 +474,16 @@
     "awardCount": 1
   },
   {
-    "recipientName": "UNIVERSAL PROTECTION SERVICE, LIMITED PARTNERSHIP",
-    "recipientUei": "MFA2CSSMMA35",
-    "totalObligated": 267313277.47,
-    "awardCount": 5
-  },
-  {
     "recipientName": "BWXT ENRICHMENT OPERATIONS, LLC",
     "recipientUei": "URJ3CAC3MSH8",
     "totalObligated": 266693104.79,
     "awardCount": 1
   },
   {
-    "recipientName": "LUMEN TECHNOLOGIES GOVERNMENT SOLUTIONS, INC.",
-    "recipientUei": "LL22S1ELLY93",
-    "totalObligated": 253158831.72,
-    "awardCount": 15
+    "recipientName": "TETRA TECH, INC.",
+    "recipientUei": "LMRMKLLL3LG5",
+    "totalObligated": 262076790.8,
+    "awardCount": 10
   },
   {
     "recipientName": "EASTERN AIR EXPRESS LLC",
@@ -597,6 +501,102 @@
     "recipientName": "AMERICAN INTERNATIONAL CONTRACTORS (SPECIAL PROJECTS) INC.",
     "recipientUei": "EK55FUQ4VBM5",
     "totalObligated": 241626203.4,
+    "awardCount": 1
+  },
+  {
+    "recipientName": "OPTUMSERVE HEALTH SERVICES, INC.",
+    "recipientUei": "G5XXLHZSW8X3",
+    "totalObligated": 230653565.13,
+    "awardCount": 1
+  },
+  {
+    "recipientName": "OPR LLC",
+    "recipientUei": "TQLJPM7R9CP5",
+    "totalObligated": 227727197.14,
+    "awardCount": 1
+  },
+  {
+    "recipientName": "MATHEMATICA INC.",
+    "recipientUei": "T41EGEAK2L35",
+    "totalObligated": 227206197.79,
+    "awardCount": 10
+  },
+  {
+    "recipientName": "LUMEN TECHNOLOGIES GOVERNMENT SOLUTIONS, INC.",
+    "recipientUei": "LL22S1ELLY93",
+    "totalObligated": 222272547.5,
+    "awardCount": 13
+  },
+  {
+    "recipientName": "TELEDYNE BROWN ENGINEERING, INC.",
+    "recipientUei": "FBRSJB6V4LW8",
+    "totalObligated": 217826024,
+    "awardCount": 1
+  },
+  {
+    "recipientName": "NAVARRO RESEARCH AND ENGINEERING, INC.",
+    "recipientUei": "CQJFK8JL6MM7",
+    "totalObligated": 214988884.28,
+    "awardCount": 3
+  },
+  {
+    "recipientName": "NORTH WIND PORTAGE, INC.",
+    "recipientUei": "UVVNPHJPMNH7",
+    "totalObligated": 212595022.11,
+    "awardCount": 1
+  },
+  {
+    "recipientName": "SCIENCE APPLICATIONS INTERNATIONAL CORPORATION",
+    "recipientUei": "L7EUZR8R5RZ3",
+    "totalObligated": 201618134.79,
+    "awardCount": 16
+  },
+  {
+    "recipientName": "DEV TECHNOLOGY GROUP INC",
+    "recipientUei": "EBHPGDLGQLB5",
+    "totalObligated": 200703569.37,
+    "awardCount": 2
+  },
+  {
+    "recipientName": "PERFORMANT RECOVERY, INC.",
+    "recipientUei": "HFAJCUH5UU53",
+    "totalObligated": 198028278.4,
+    "awardCount": 2
+  },
+  {
+    "recipientName": "RWE CLEAN ENERGY SOLUTIONS, INC.",
+    "recipientUei": "NNSMP8RVG2R6",
+    "totalObligated": 184564187.55,
+    "awardCount": 1
+  },
+  {
+    "recipientName": "ROBINSON AVIATION (RVA), INC.",
+    "recipientUei": "Q7YGUF7AVHZ4",
+    "totalObligated": 183744428.32,
+    "awardCount": 4
+  },
+  {
+    "recipientName": "KEYLOGIC, LLC",
+    "recipientUei": "YSL4NDJMULJ1",
+    "totalObligated": 181675527,
+    "awardCount": 1
+  },
+  {
+    "recipientName": "FOUR POINTS TECHNOLOGY, L.L.C.",
+    "recipientUei": "H1KHJPJH9R51",
+    "totalObligated": 180992296.29,
+    "awardCount": 15
+  },
+  {
+    "recipientName": "MANHATTAN TELECOMMUNICATIONS CORPORATION LLC",
+    "recipientUei": "C5D6CL7CMPH5",
+    "totalObligated": 176294372.24,
+    "awardCount": 2
+  },
+  {
+    "recipientName": "KBC ENERGY SOLUTIONS LLC",
+    "recipientUei": "JZBEGKLDQM68",
+    "totalObligated": 173425889.45,
     "awardCount": 1
   }
 ]
