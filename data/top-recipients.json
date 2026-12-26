@@ -150,6 +150,12 @@
     "awardCount": 3
   },
   {
+    "recipientName": "THE MITRE CORPORATION",
+    "recipientUei": "DMHDNDCPWUD1",
+    "totalObligated": 819424574.23,
+    "awardCount": 1
+  },
+  {
     "recipientName": "BAE SYSTEMS SPACE & MISSION SYSTEMS INC.",
     "recipientUei": "C8ZLJ61YJ528",
     "totalObligated": 808422714.65,
@@ -186,6 +192,12 @@
     "awardCount": 1
   },
   {
+    "recipientName": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
+    "recipientUei": "U2JMKHNS5TG4",
+    "totalObligated": 506728291.35,
+    "awardCount": 12
+  },
+  {
     "recipientName": "SOUTHERN OHIO CLEANUP COMPANY LLC",
     "recipientUei": "NYYVB7U3D766",
     "totalObligated": 478905154.32,
@@ -214,12 +226,6 @@
     "recipientUei": "MMLKPW9JLX64",
     "totalObligated": 354347016.2,
     "awardCount": 13
-  },
-  {
-    "recipientName": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
-    "recipientUei": "YC1YP79BFD19",
-    "totalObligated": 350218617.12,
-    "awardCount": 11
   },
   {
     "recipientName": "NELNET SERVICING LLC",
@@ -452,14 +458,14 @@
   {
     "recipientName": "AMENTUM SERVICES, INC.",
     "recipientUei": "QEMLRQA7PLG4",
-    "totalObligated": 103445798.25,
-    "awardCount": 102
+    "totalObligated": 103453746.6,
+    "awardCount": 117
   },
   {
     "recipientName": "HIGHLIGHT TECHNOLOGIES, LLC",
     "recipientUei": "C2MSYQALD3E4",
-    "totalObligated": 95035839.82,
-    "awardCount": 1
+    "totalObligated": 102852386.77,
+    "awardCount": 2
   },
   {
     "recipientName": "CUSTOMER VALUE PARTNERS, LLC",
@@ -592,11 +598,5 @@
     "recipientUei": "NKU3DN6KB1N4",
     "totalObligated": 62860431.5,
     "awardCount": 2
-  },
-  {
-    "recipientName": "GARCO CONSTRUCTION, INC.",
-    "recipientUei": "KHCKQ1ZWE6P4",
-    "totalObligated": 61254382.38,
-    "awardCount": 1
   }
 ]
