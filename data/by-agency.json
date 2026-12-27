@@ -16,23 +16,23 @@
   },
   {
     "awardingAgency": "General Services Administration",
-    "totalObligated": 7136410654.28,
-    "awardCount": 10270
+    "totalObligated": 7132400010.14,
+    "awardCount": 10734
   },
   {
     "awardingAgency": "Department of Homeland Security",
-    "totalObligated": 5439949525.92,
+    "totalObligated": 5438945929.92,
     "awardCount": 366
   },
   {
     "awardingAgency": "Department of Health and Human Services",
-    "totalObligated": 3554868852.69,
-    "awardCount": 333
+    "totalObligated": 3549367304.03,
+    "awardCount": 323
   },
   {
     "awardingAgency": "Department of Veterans Affairs",
-    "totalObligated": 3284241570.06,
-    "awardCount": 840
+    "totalObligated": 3280796511.42,
+    "awardCount": 835
   },
   {
     "awardingAgency": "Department of Education",
@@ -51,8 +51,8 @@
   },
   {
     "awardingAgency": "Department of State",
-    "totalObligated": 902936342.68,
-    "awardCount": 134
+    "totalObligated": 902543188.84,
+    "awardCount": 128
   },
   {
     "awardingAgency": "Department of Commerce",
@@ -61,13 +61,13 @@
   },
   {
     "awardingAgency": "Department of the Interior",
-    "totalObligated": 689515883.2,
-    "awardCount": 287
+    "totalObligated": 687332738.07,
+    "awardCount": 283
   },
   {
     "awardingAgency": "Department of Justice",
-    "totalObligated": 534067844.84,
-    "awardCount": 600
+    "totalObligated": 532892440.84,
+    "awardCount": 597
   },
   {
     "awardingAgency": "Department of the Treasury",
@@ -76,13 +76,13 @@
   },
   {
     "awardingAgency": "Environmental Protection Agency",
-    "totalObligated": 352803349.79,
-    "awardCount": 112
+    "totalObligated": 352334184.14,
+    "awardCount": 110
   },
   {
     "awardingAgency": "Department of Agriculture",
-    "totalObligated": 335605541.31,
-    "awardCount": 366
+    "totalObligated": 335575361.31,
+    "awardCount": 365
   },
   {
     "awardingAgency": "Federal Communications Commission",
@@ -101,13 +101,8 @@
   },
   {
     "awardingAgency": "Federal Trade Commission",
-    "totalObligated": 124519221.85,
-    "awardCount": 11
-  },
-  {
-    "awardingAgency": "National Archives and Records Administration",
-    "totalObligated": 36988383.9,
-    "awardCount": 19
+    "totalObligated": 124027686.76,
+    "awardCount": 5
   },
   {
     "awardingAgency": "Agency for International Development",
@@ -118,6 +113,11 @@
     "awardingAgency": "Peace Corps",
     "totalObligated": 24238294.42,
     "awardCount": 2
+  },
+  {
+    "awardingAgency": "National Archives and Records Administration",
+    "totalObligated": 17073531.99,
+    "awardCount": 12
   },
   {
     "awardingAgency": "Commodity Futures Trading Commission",
