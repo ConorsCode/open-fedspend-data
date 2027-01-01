@@ -2,8 +2,8 @@
   {
     "naicsCode": "561210",
     "naicsDescription": "FACILITIES SUPPORT SERVICES",
-    "totalObligated": 75335616921.46,
-    "awardCount": 69
+    "totalObligated": 75378147021.13,
+    "awardCount": 122
   },
   {
     "naicsCode": "541710",
@@ -14,38 +14,50 @@
   {
     "naicsCode": "541715",
     "naicsDescription": "RESEARCH AND DEVELOPMENT IN THE PHYSICAL, ENGINEERING, AND LIFE SCIENCES (EXCEPT NANOTECHNOLOGY AND BIOTECHNOLOGY)",
-    "totalObligated": 16583530633.29,
-    "awardCount": 33
+    "totalObligated": 18072994094.31,
+    "awardCount": 67
   },
   {
     "naicsCode": "541512",
     "naicsDescription": "COMPUTER SYSTEMS DESIGN SERVICES",
-    "totalObligated": 4002643020.4,
-    "awardCount": 47
+    "totalObligated": 5120632781.81,
+    "awardCount": 75
   },
   {
     "naicsCode": "236220",
     "naicsDescription": "COMMERCIAL AND INSTITUTIONAL BUILDING CONSTRUCTION",
-    "totalObligated": 1591421623.38,
-    "awardCount": 51
+    "totalObligated": 1705574944.29,
+    "awardCount": 83
   },
   {
     "naicsCode": "541330",
     "naicsDescription": "ENGINEERING SERVICES",
-    "totalObligated": 1436590525.63,
-    "awardCount": 86
-  },
-  {
-    "naicsCode": "541990",
-    "naicsDescription": "ALL OTHER PROFESSIONAL, SCIENTIFIC, AND TECHNICAL SERVICES",
-    "totalObligated": 1144396631,
-    "awardCount": 43
+    "totalObligated": 1578151113.32,
+    "awardCount": 130
   },
   {
     "naicsCode": "522390",
     "naicsDescription": "OTHER ACTIVITIES RELATED TO CREDIT INTERMEDIATION",
-    "totalObligated": 1000529336.49,
-    "awardCount": 5
+    "totalObligated": 1310759645.85,
+    "awardCount": 7
+  },
+  {
+    "naicsCode": "541990",
+    "naicsDescription": "ALL OTHER PROFESSIONAL, SCIENTIFIC, AND TECHNICAL SERVICES",
+    "totalObligated": 1160397729.2,
+    "awardCount": 56
+  },
+  {
+    "naicsCode": "541511",
+    "naicsDescription": "CUSTOM COMPUTER PROGRAMMING SERVICES",
+    "totalObligated": 920101395.45,
+    "awardCount": 51
+  },
+  {
+    "naicsCode": "541519",
+    "naicsDescription": "OTHER COMPUTER RELATED SERVICES",
+    "totalObligated": 846969494.85,
+    "awardCount": 248
   },
   {
     "naicsCode": "524114",
@@ -56,20 +68,32 @@
   {
     "naicsCode": "237110",
     "naicsDescription": "WATER AND SEWER LINE AND RELATED STRUCTURES CONSTRUCTION",
-    "totalObligated": 559456748.34,
-    "awardCount": 16
-  },
-  {
-    "naicsCode": "541519",
-    "naicsDescription": "OTHER COMPUTER RELATED SERVICES",
-    "totalObligated": 479098043.54,
-    "awardCount": 156
+    "totalObligated": 559613402.22,
+    "awardCount": 17
   },
   {
     "naicsCode": "541611",
     "naicsDescription": "ADMINISTRATIVE MANAGEMENT AND GENERAL MANAGEMENT CONSULTING SERVICES",
-    "totalObligated": 462531922.44,
-    "awardCount": 96
+    "totalObligated": 552347886.3,
+    "awardCount": 130
+  },
+  {
+    "naicsCode": "811210",
+    "naicsDescription": "ELECTRONIC AND PRECISION EQUIPMENT REPAIR AND MAINTENANCE",
+    "totalObligated": 472213692.75,
+    "awardCount": 63
+  },
+  {
+    "naicsCode": "621111",
+    "naicsDescription": "OFFICES OF PHYSICIANS (EXCEPT MENTAL HEALTH SPECIALISTS)",
+    "totalObligated": 366562100.11,
+    "awardCount": 14
+  },
+  {
+    "naicsCode": "517110",
+    "naicsDescription": "WIRED TELECOMMUNICATIONS CARRIERS",
+    "totalObligated": 269265187.67,
+    "awardCount": 6
   },
   {
     "naicsCode": "561499",
@@ -80,14 +104,14 @@
   {
     "naicsCode": "561612",
     "naicsDescription": "SECURITY GUARDS AND PATROL SERVICES",
-    "totalObligated": 252177370.63,
-    "awardCount": 28
+    "totalObligated": 259782691.41,
+    "awardCount": 43
   },
   {
-    "naicsCode": "541511",
-    "naicsDescription": "CUSTOM COMPUTER PROGRAMMING SERVICES",
-    "totalObligated": 251614791.77,
-    "awardCount": 32
+    "naicsCode": "334511",
+    "naicsDescription": "SEARCH, DETECTION, NAVIGATION, GUIDANCE, AERONAUTICAL, AND NAUTICAL SYSTEM AND INSTRUMENT MANUFACTURING",
+    "totalObligated": 210781777.76,
+    "awardCount": 9
   },
   {
     "naicsCode": "541211",
@@ -96,22 +120,16 @@
     "awardCount": 3
   },
   {
-    "naicsCode": "517110",
-    "naicsDescription": "WIRED TELECOMMUNICATIONS CARRIERS",
-    "totalObligated": 174414676.35,
-    "awardCount": 4
-  },
-  {
     "naicsCode": "561440",
     "naicsDescription": "COLLECTION AGENCIES",
-    "totalObligated": 170990217.6,
-    "awardCount": 5
+    "totalObligated": 182990217.6,
+    "awardCount": 6
   },
   {
     "naicsCode": "221122",
     "naicsDescription": "ELECTRIC POWER DISTRIBUTION",
-    "totalObligated": 146338914.15,
-    "awardCount": 5
+    "totalObligated": 154205562.1,
+    "awardCount": 11
   },
   {
     "naicsCode": "522310",
@@ -122,14 +140,20 @@
   {
     "naicsCode": "237990",
     "naicsDescription": "OTHER HEAVY AND CIVIL ENGINEERING CONSTRUCTION",
-    "totalObligated": 117049351.65,
-    "awardCount": 3
+    "totalObligated": 136732351.65,
+    "awardCount": 4
   },
   {
-    "naicsCode": "334511",
-    "naicsDescription": "SEARCH, DETECTION, NAVIGATION, GUIDANCE, AERONAUTICAL, AND NAUTICAL SYSTEM AND INSTRUMENT MANUFACTURING",
-    "totalObligated": 96551005.7,
-    "awardCount": 5
+    "naicsCode": "531190",
+    "naicsDescription": "LESSORS OF OTHER REAL ESTATE PROPERTY",
+    "totalObligated": 133040513.2,
+    "awardCount": 1
+  },
+  {
+    "naicsCode": "337214",
+    "naicsDescription": "OFFICE FURNITURE (EXCEPT WOOD) MANUFACTURING",
+    "totalObligated": 119295877.63,
+    "awardCount": 66
   },
   {
     "naicsCode": "541712",
@@ -138,34 +162,64 @@
     "awardCount": 8
   },
   {
-    "naicsCode": "337214",
-    "naicsDescription": "OFFICE FURNITURE (EXCEPT WOOD) MANUFACTURING",
-    "totalObligated": 91080276.77,
-    "awardCount": 50
-  },
-  {
     "naicsCode": "518210",
     "naicsDescription": "COMPUTING INFRASTRUCTURE PROVIDERS, DATA PROCESSING, WEB HOSTING, AND RELATED SERVICES",
-    "totalObligated": 82969445.83,
-    "awardCount": 10
-  },
-  {
-    "naicsCode": "332999",
-    "naicsDescription": "ALL OTHER MISCELLANEOUS FABRICATED METAL PRODUCT MANUFACTURING",
-    "totalObligated": 81981657.28,
-    "awardCount": 17
+    "totalObligated": 94497595.19,
+    "awardCount": 14
   },
   {
     "naicsCode": "336611",
     "naicsDescription": "SHIP BUILDING AND REPAIRING",
-    "totalObligated": 75387876.13,
-    "awardCount": 12
+    "totalObligated": 82203697.03,
+    "awardCount": 19
+  },
+  {
+    "naicsCode": "332999",
+    "naicsDescription": "ALL OTHER MISCELLANEOUS FABRICATED METAL PRODUCT MANUFACTURING",
+    "totalObligated": 82017958.57,
+    "awardCount": 23
+  },
+  {
+    "naicsCode": "541620",
+    "naicsDescription": "ENVIRONMENTAL CONSULTING SERVICES",
+    "totalObligated": 80239686.24,
+    "awardCount": 47
+  },
+  {
+    "naicsCode": "611519",
+    "naicsDescription": "OTHER TECHNICAL AND TRADE SCHOOLS",
+    "totalObligated": 70598439.52,
+    "awardCount": 2
+  },
+  {
+    "naicsCode": "483111",
+    "naicsDescription": "DEEP SEA FREIGHT TRANSPORTATION",
+    "totalObligated": 69434799.09,
+    "awardCount": 66
+  },
+  {
+    "naicsCode": "561320",
+    "naicsDescription": "TEMPORARY HELP SERVICES",
+    "totalObligated": 64685494.23,
+    "awardCount": 89
+  },
+  {
+    "naicsCode": "541690",
+    "naicsDescription": "OTHER SCIENTIFIC AND TECHNICAL CONSULTING SERVICES",
+    "totalObligated": 62950687.91,
+    "awardCount": 33
   },
   {
     "naicsCode": "922140",
     "naicsDescription": "CORRECTIONAL INSTITUTIONS",
     "totalObligated": 60109518.61,
     "awardCount": 2
+  },
+  {
+    "naicsCode": "541930",
+    "naicsDescription": "TRANSLATION AND INTERPRETATION SERVICES",
+    "totalObligated": 58653397.66,
+    "awardCount": 18
   },
   {
     "naicsCode": "541320",
@@ -182,32 +236,56 @@
   {
     "naicsCode": "492110",
     "naicsDescription": "COURIERS AND EXPRESS DELIVERY SERVICES",
-    "totalObligated": 50810500.53,
-    "awardCount": 22
+    "totalObligated": 51807810.91,
+    "awardCount": 30
+  },
+  {
+    "naicsCode": "562910",
+    "naicsDescription": "REMEDIATION SERVICES",
+    "totalObligated": 50408767.97,
+    "awardCount": 30
+  },
+  {
+    "naicsCode": "493110",
+    "naicsDescription": "GENERAL WAREHOUSING AND STORAGE",
+    "totalObligated": 49473735.35,
+    "awardCount": 10
   },
   {
     "naicsCode": "541714",
     "naicsDescription": "RESEARCH AND DEVELOPMENT IN BIOTECHNOLOGY (EXCEPT NANOBIOTECHNOLOGY)",
-    "totalObligated": 43600000.76,
-    "awardCount": 7
+    "totalObligated": 46999694.19,
+    "awardCount": 9
   },
   {
     "naicsCode": "561621",
     "naicsDescription": "SECURITY SYSTEMS SERVICES (EXCEPT LOCKSMITHS)",
-    "totalObligated": 37723446.14,
-    "awardCount": 17
+    "totalObligated": 40675150.93,
+    "awardCount": 26
   },
   {
-    "naicsCode": "531110",
-    "naicsDescription": "LESSORS OF RESIDENTIAL BUILDINGS AND DWELLINGS",
-    "totalObligated": 35324019.69,
-    "awardCount": 2
+    "naicsCode": "511210",
+    "naicsDescription": "SOFTWARE PUBLISHERS",
+    "totalObligated": 38829005.13,
+    "awardCount": 21
   },
   {
     "naicsCode": "334220",
     "naicsDescription": "RADIO AND TELEVISION BROADCASTING AND WIRELESS COMMUNICATIONS EQUIPMENT MANUFACTURING",
-    "totalObligated": 35044433.66,
+    "totalObligated": 38247679.79,
+    "awardCount": 7
+  },
+  {
+    "naicsCode": "531110",
+    "naicsDescription": "LESSORS OF RESIDENTIAL BUILDINGS AND DWELLINGS",
+    "totalObligated": 35382253.69,
     "awardCount": 4
+  },
+  {
+    "naicsCode": "336110",
+    "naicsDescription": "AUTOMOBILE AND LIGHT DUTY MOTOR VEHICLE MANUFACTURING",
+    "totalObligated": 35212810.12,
+    "awardCount": 477
   },
   {
     "naicsCode": "624110",
@@ -216,58 +294,52 @@
     "awardCount": 1
   },
   {
-    "naicsCode": "541620",
-    "naicsDescription": "ENVIRONMENTAL CONSULTING SERVICES",
-    "totalObligated": 33203582.79,
-    "awardCount": 32
-  },
-  {
-    "naicsCode": "561320",
-    "naicsDescription": "TEMPORARY HELP SERVICES",
-    "totalObligated": 32328392.97,
-    "awardCount": 52
-  },
-  {
     "naicsCode": "331410",
     "naicsDescription": "NONFERROUS METAL (EXCEPT ALUMINUM) SMELTING AND REFINING",
     "totalObligated": 31742470,
     "awardCount": 2
   },
   {
+    "naicsCode": "561611",
+    "naicsDescription": "INVESTIGATION AND PERSONAL BACKGROUND CHECK SERVICES",
+    "totalObligated": 31617295.95,
+    "awardCount": 10
+  },
+  {
     "naicsCode": "541614",
     "naicsDescription": "PROCESS, PHYSICAL DISTRIBUTION, AND LOGISTICS CONSULTING SERVICES",
-    "totalObligated": 30606477.51,
-    "awardCount": 8
-  },
-  {
-    "naicsCode": "511210",
-    "naicsDescription": "SOFTWARE PUBLISHERS",
-    "totalObligated": 30253170.34,
-    "awardCount": 15
-  },
-  {
-    "naicsCode": "315999",
-    "naicsDescription": "OTHER APPAREL ACCESSORIES AND OTHER APPAREL MANUFACTURING",
-    "totalObligated": 29272712.31,
-    "awardCount": 1
-  },
-  {
-    "naicsCode": "541690",
-    "naicsDescription": "OTHER SCIENTIFIC AND TECHNICAL CONSULTING SERVICES",
-    "totalObligated": 29225183.22,
-    "awardCount": 27
+    "totalObligated": 31339266.87,
+    "awardCount": 10
   },
   {
     "naicsCode": "541612",
     "naicsDescription": "HUMAN RESOURCES CONSULTING SERVICES (2007), HUMAN RESOURCES AND EXECUTIVE SEARCH CONSULTING SERVICES (2002)",
-    "totalObligated": 28707168.92,
-    "awardCount": 3
+    "totalObligated": 30680922.17,
+    "awardCount": 4
+  },
+  {
+    "naicsCode": "315999",
+    "naicsDescription": "OTHER APPAREL ACCESSORIES AND OTHER APPAREL MANUFACTURING",
+    "totalObligated": 29964727.46,
+    "awardCount": 2
+  },
+  {
+    "naicsCode": "336112",
+    "naicsDescription": "LIGHT TRUCK AND UTILITY VEHICLE MANUFACTURING",
+    "totalObligated": 28625277.87,
+    "awardCount": 7
   },
   {
     "naicsCode": "561720",
     "naicsDescription": "JANITORIAL SERVICES",
-    "totalObligated": 25984318.87,
-    "awardCount": 26
+    "totalObligated": 27883428.59,
+    "awardCount": 35
+  },
+  {
+    "naicsCode": "541199",
+    "naicsDescription": "ALL OTHER LEGAL SERVICES",
+    "totalObligated": 26859734.33,
+    "awardCount": 27
   },
   {
     "naicsCode": "336411",
@@ -276,10 +348,22 @@
     "awardCount": 6
   },
   {
-    "naicsCode": "483111",
-    "naicsDescription": "DEEP SEA FREIGHT TRANSPORTATION",
-    "totalObligated": 25175530.98,
-    "awardCount": 41
+    "naicsCode": "336414",
+    "naicsDescription": "GUIDED MISSILE AND SPACE VEHICLE MANUFACTURING",
+    "totalObligated": 25465193.74,
+    "awardCount": 1
+  },
+  {
+    "naicsCode": "311611",
+    "naicsDescription": "ANIMAL (EXCEPT POULTRY) SLAUGHTERING",
+    "totalObligated": 24002124,
+    "awardCount": 5
+  },
+  {
+    "naicsCode": "334111",
+    "naicsDescription": "ELECTRONIC COMPUTER MANUFACTURING",
+    "totalObligated": 23915500.34,
+    "awardCount": 20
   },
   {
     "naicsCode": "811118",
@@ -288,76 +372,106 @@
     "awardCount": 1
   },
   {
-    "naicsCode": "334111",
-    "naicsDescription": "ELECTRONIC COMPUTER MANUFACTURING",
-    "totalObligated": 23798149.11,
-    "awardCount": 13
-  },
-  {
     "naicsCode": "339112",
     "naicsDescription": "SURGICAL AND MEDICAL INSTRUMENT MANUFACTURING",
-    "totalObligated": 21771481.13,
-    "awardCount": 47
-  },
-  {
-    "naicsCode": "611430",
-    "naicsDescription": "PROFESSIONAL AND MANAGEMENT DEVELOPMENT TRAINING",
-    "totalObligated": 21564454.99,
-    "awardCount": 10
-  },
-  {
-    "naicsCode": "621111",
-    "naicsDescription": "OFFICES OF PHYSICIANS (EXCEPT MENTAL HEALTH SPECIALISTS)",
-    "totalObligated": 20278861.38,
-    "awardCount": 9
-  },
-  {
-    "naicsCode": "562910",
-    "naicsDescription": "REMEDIATION SERVICES",
-    "totalObligated": 19743137.99,
-    "awardCount": 21
-  },
-  {
-    "naicsCode": "622110",
-    "naicsDescription": "GENERAL MEDICAL AND SURGICAL HOSPITALS",
-    "totalObligated": 18959623.5,
-    "awardCount": 49
-  },
-  {
-    "naicsCode": "517312",
-    "naicsDescription": "WIRELESS TELECOMMUNICATIONS CARRIERS (EXCEPT SATELLITE)",
-    "totalObligated": 18304013.54,
-    "awardCount": 11
-  },
-  {
-    "naicsCode": "513210",
-    "naicsDescription": "SOFTWARE PUBLISHERS",
-    "totalObligated": 17947643.47,
-    "awardCount": 15
-  },
-  {
-    "naicsCode": "812930",
-    "naicsDescription": "PARKING LOTS AND GARAGES",
-    "totalObligated": 13537749.64,
-    "awardCount": 10
+    "totalObligated": 22471001.14,
+    "awardCount": 59
   },
   {
     "naicsCode": "238210",
     "naicsDescription": "ELECTRICAL CONTRACTORS AND OTHER WIRING INSTALLATION CONTRACTORS",
-    "totalObligated": 12842154.95,
-    "awardCount": 12
+    "totalObligated": 22028517.07,
+    "awardCount": 17
   },
   {
-    "naicsCode": "611310",
-    "naicsDescription": "COLLEGES, UNIVERSITIES, AND PROFESSIONAL SCHOOLS",
-    "totalObligated": 12669654.76,
+    "naicsCode": "611430",
+    "naicsDescription": "PROFESSIONAL AND MANAGEMENT DEVELOPMENT TRAINING",
+    "totalObligated": 21875974.54,
+    "awardCount": 13
+  },
+  {
+    "naicsCode": "623990",
+    "naicsDescription": "OTHER RESIDENTIAL CARE FACILITIES",
+    "totalObligated": 21536879.27,
+    "awardCount": 10
+  },
+  {
+    "naicsCode": "513210",
+    "naicsDescription": "SOFTWARE PUBLISHERS",
+    "totalObligated": 19904811.92,
+    "awardCount": 22
+  },
+  {
+    "naicsCode": "541618",
+    "naicsDescription": "OTHER MANAGEMENT CONSULTING SERVICES",
+    "totalObligated": 19516910.14,
+    "awardCount": 7
+  },
+  {
+    "naicsCode": "622110",
+    "naicsDescription": "GENERAL MEDICAL AND SURGICAL HOSPITALS",
+    "totalObligated": 19355080.53,
+    "awardCount": 60
+  },
+  {
+    "naicsCode": "517312",
+    "naicsDescription": "WIRELESS TELECOMMUNICATIONS CARRIERS (EXCEPT SATELLITE)",
+    "totalObligated": 18327162.52,
     "awardCount": 14
   },
   {
     "naicsCode": "513120",
     "naicsDescription": "PERIODICAL PUBLISHERS",
-    "totalObligated": 12123444.77,
-    "awardCount": 7
+    "totalObligated": 17936294.58,
+    "awardCount": 9
+  },
+  {
+    "naicsCode": "334516",
+    "naicsDescription": "ANALYTICAL LABORATORY INSTRUMENT MANUFACTURING",
+    "totalObligated": 16421926.94,
+    "awardCount": 60
+  },
+  {
+    "naicsCode": "237310",
+    "naicsDescription": "HIGHWAY, STREET, AND BRIDGE CONSTRUCTION",
+    "totalObligated": 15764204,
+    "awardCount": 8
+  },
+  {
+    "naicsCode": "621511",
+    "naicsDescription": "MEDICAL LABORATORIES",
+    "totalObligated": 15355378.47,
+    "awardCount": 21
+  },
+  {
+    "naicsCode": "238220",
+    "naicsDescription": "PLUMBING, HEATING, AND AIR-CONDITIONING CONTRACTORS",
+    "totalObligated": 14789355.33,
+    "awardCount": 24
+  },
+  {
+    "naicsCode": "325412",
+    "naicsDescription": "PHARMACEUTICAL PREPARATION MANUFACTURING",
+    "totalObligated": 14775269.42,
+    "awardCount": 71
+  },
+  {
+    "naicsCode": "812930",
+    "naicsDescription": "PARKING LOTS AND GARAGES",
+    "totalObligated": 13555344.28,
+    "awardCount": 11
+  },
+  {
+    "naicsCode": "611310",
+    "naicsDescription": "COLLEGES, UNIVERSITIES, AND PROFESSIONAL SCHOOLS",
+    "totalObligated": 13463915.19,
+    "awardCount": 12
+  },
+  {
+    "naicsCode": "334517",
+    "naicsDescription": "IRRADIATION APPARATUS MANUFACTURING",
+    "totalObligated": 12765074.91,
+    "awardCount": 23
   },
   {
     "naicsCode": "238140",
@@ -366,28 +480,16 @@
     "awardCount": 1
   },
   {
-    "naicsCode": "334517",
-    "naicsDescription": "IRRADIATION APPARATUS MANUFACTURING",
-    "totalObligated": 11697801.35,
-    "awardCount": 19
+    "naicsCode": "541219",
+    "naicsDescription": "OTHER ACCOUNTING SERVICES",
+    "totalObligated": 11732949.32,
+    "awardCount": 3
   },
   {
-    "naicsCode": "334516",
-    "naicsDescription": "ANALYTICAL LABORATORY INSTRUMENT MANUFACTURING",
-    "totalObligated": 11575731.09,
-    "awardCount": 45
-  },
-  {
-    "naicsCode": "237310",
-    "naicsDescription": "HIGHWAY, STREET, AND BRIDGE CONSTRUCTION",
-    "totalObligated": 11422583,
-    "awardCount": 6
-  },
-  {
-    "naicsCode": "621511",
-    "naicsDescription": "MEDICAL LABORATORIES",
-    "totalObligated": 10947162.94,
-    "awardCount": 15
+    "naicsCode": "532490",
+    "naicsDescription": "OTHER COMMERCIAL AND INDUSTRIAL MACHINERY AND EQUIPMENT RENTAL AND LEASING",
+    "totalObligated": 11449762.1,
+    "awardCount": 12
   },
   {
     "naicsCode": "522320",
@@ -396,16 +498,22 @@
     "awardCount": 4
   },
   {
-    "naicsCode": "532490",
-    "naicsDescription": "OTHER COMMERCIAL AND INDUSTRIAL MACHINERY AND EQUIPMENT RENTAL AND LEASING",
-    "totalObligated": 10284732.17,
-    "awardCount": 9
+    "naicsCode": "621498",
+    "naicsDescription": "ALL OTHER OUTPATIENT CARE CENTERS",
+    "totalObligated": 10651100.85,
+    "awardCount": 4
+  },
+  {
+    "naicsCode": "541720",
+    "naicsDescription": "RESEARCH AND DEVELOPMENT IN THE SOCIAL SCIENCES AND HUMANITIES",
+    "totalObligated": 10258189.65,
+    "awardCount": 4
   },
   {
     "naicsCode": "115310",
     "naicsDescription": "SUPPORT ACTIVITIES FOR FORESTRY",
-    "totalObligated": 10015225.04,
-    "awardCount": 118
+    "totalObligated": 10164435.68,
+    "awardCount": 124
   },
   {
     "naicsCode": "334290",
@@ -414,46 +522,52 @@
     "awardCount": 11
   },
   {
-    "naicsCode": "541618",
-    "naicsDescription": "OTHER MANAGEMENT CONSULTING SERVICES",
-    "totalObligated": 9514908.43,
-    "awardCount": 3
-  },
-  {
-    "naicsCode": "621399",
-    "naicsDescription": "OFFICES OF ALL OTHER MISCELLANEOUS HEALTH PRACTITIONERS",
-    "totalObligated": 8750072.13,
-    "awardCount": 7
-  },
-  {
-    "naicsCode": "541930",
-    "naicsDescription": "TRANSLATION AND INTERPRETATION SERVICES",
-    "totalObligated": 8333869.04,
-    "awardCount": 8
-  },
-  {
-    "naicsCode": "541199",
-    "naicsDescription": "ALL OTHER LEGAL SERVICES",
-    "totalObligated": 8067786.84,
+    "naicsCode": "541310",
+    "naicsDescription": "ARCHITECTURAL SERVICES",
+    "totalObligated": 9569379.02,
     "awardCount": 18
-  },
-  {
-    "naicsCode": "811210",
-    "naicsDescription": "ELECTRONIC AND PRECISION EQUIPMENT REPAIR AND MAINTENANCE",
-    "totalObligated": 8011566.93,
-    "awardCount": 40
-  },
-  {
-    "naicsCode": "621498",
-    "naicsDescription": "ALL OTHER OUTPATIENT CARE CENTERS",
-    "totalObligated": 7995709.23,
-    "awardCount": 1
   },
   {
     "naicsCode": "115210",
     "naicsDescription": "SUPPORT ACTIVITIES FOR ANIMAL PRODUCTION",
-    "totalObligated": 7967533.4,
-    "awardCount": 6
+    "totalObligated": 9519669.94,
+    "awardCount": 8
+  },
+  {
+    "naicsCode": "561730",
+    "naicsDescription": "LANDSCAPING SERVICES",
+    "totalObligated": 9332074.33,
+    "awardCount": 23
+  },
+  {
+    "naicsCode": "562119",
+    "naicsDescription": "OTHER WASTE COLLECTION",
+    "totalObligated": 8823999.95,
+    "awardCount": 5
+  },
+  {
+    "naicsCode": "621399",
+    "naicsDescription": "OFFICES OF ALL OTHER MISCELLANEOUS HEALTH PRACTITIONERS",
+    "totalObligated": 8761500.13,
+    "awardCount": 8
+  },
+  {
+    "naicsCode": "519290",
+    "naicsDescription": "WEB SEARCH PORTALS AND ALL OTHER INFORMATION SERVICES",
+    "totalObligated": 8438124.23,
+    "awardCount": 9
+  },
+  {
+    "naicsCode": "621999",
+    "naicsDescription": "ALL OTHER MISCELLANEOUS AMBULATORY HEALTH CARE SERVICES",
+    "totalObligated": 7932076.4,
+    "awardCount": 3
+  },
+  {
+    "naicsCode": "519130",
+    "naicsDescription": "INTERNET PUBLISHING AND BROADCASTING AND WEB SEARCH PORTALS",
+    "totalObligated": 7843353.58,
+    "awardCount": 7
   },
   {
     "naicsCode": "511199",
@@ -462,46 +576,34 @@
     "awardCount": 1
   },
   {
-    "naicsCode": "541720",
-    "naicsDescription": "RESEARCH AND DEVELOPMENT IN THE SOCIAL SCIENCES AND HUMANITIES",
-    "totalObligated": 7708503.65,
+    "naicsCode": "621320",
+    "naicsDescription": "OFFICES OF OPTOMETRISTS",
+    "totalObligated": 7786152.27,
     "awardCount": 3
   },
   {
-    "naicsCode": "519290",
-    "naicsDescription": "WEB SEARCH PORTALS AND ALL OTHER INFORMATION SERVICES",
-    "totalObligated": 7324440.53,
-    "awardCount": 6
+    "naicsCode": "339113",
+    "naicsDescription": "SURGICAL APPLIANCE AND SUPPLIES MANUFACTURING",
+    "totalObligated": 7715909.66,
+    "awardCount": 107
   },
   {
-    "naicsCode": "336110",
-    "naicsDescription": "AUTOMOBILE AND LIGHT DUTY MOTOR VEHICLE MANUFACTURING",
-    "totalObligated": 7294269.41,
-    "awardCount": 185
+    "naicsCode": "311615",
+    "naicsDescription": "POULTRY PROCESSING",
+    "totalObligated": 6634956.6,
+    "awardCount": 5
   },
   {
-    "naicsCode": "621320",
-    "naicsDescription": "OFFICES OF OPTOMETRISTS",
-    "totalObligated": 7282899.27,
-    "awardCount": 2
-  },
-  {
-    "naicsCode": "561730",
-    "naicsDescription": "LANDSCAPING SERVICES",
-    "totalObligated": 7047242.69,
-    "awardCount": 16
+    "naicsCode": "484210",
+    "naicsDescription": "USED HOUSEHOLD AND OFFICE GOODS MOVING",
+    "totalObligated": 6534018.13,
+    "awardCount": 5
   },
   {
     "naicsCode": "523940",
     "naicsDescription": "PORTFOLIO MANAGEMENT AND INVESTMENT ADVICE",
     "totalObligated": 6505874.38,
     "awardCount": 3
-  },
-  {
-    "naicsCode": "623990",
-    "naicsDescription": "OTHER RESIDENTIAL CARE FACILITIES",
-    "totalObligated": 6165151.03,
-    "awardCount": 4
   },
   {
     "naicsCode": "621112",
@@ -516,46 +618,46 @@
     "awardCount": 3
   },
   {
-    "naicsCode": "541310",
-    "naicsDescription": "ARCHITECTURAL SERVICES",
-    "totalObligated": 5664438.93,
-    "awardCount": 14
-  },
-  {
-    "naicsCode": "493110",
-    "naicsDescription": "GENERAL WAREHOUSING AND STORAGE",
-    "totalObligated": 5599437.03,
+    "naicsCode": "311421",
+    "naicsDescription": "FRUIT AND VEGETABLE CANNING",
+    "totalObligated": 5826957.01,
     "awardCount": 5
-  },
-  {
-    "naicsCode": "311611",
-    "naicsDescription": "ANIMAL (EXCEPT POULTRY) SLAUGHTERING",
-    "totalObligated": 5274232,
-    "awardCount": 2
   },
   {
     "naicsCode": "561110",
     "naicsDescription": "OFFICE ADMINISTRATIVE SERVICES",
-    "totalObligated": 4706263.2,
-    "awardCount": 4
+    "totalObligated": 5564160.71,
+    "awardCount": 6
   },
   {
-    "naicsCode": "238220",
-    "naicsDescription": "PLUMBING, HEATING, AND AIR-CONDITIONING CONTRACTORS",
-    "totalObligated": 4633402.42,
-    "awardCount": 12
+    "naicsCode": "517121",
+    "naicsDescription": "TELECOMMUNICATIONS RESELLERS",
+    "totalObligated": 5230425.1,
+    "awardCount": 5
   },
   {
     "naicsCode": "517919",
     "naicsDescription": "ALL OTHER TELECOMMUNICATIONS",
-    "totalObligated": 4485775,
-    "awardCount": 1
+    "totalObligated": 4547821.69,
+    "awardCount": 2
   },
   {
     "naicsCode": "611699",
     "naicsDescription": "ALL OTHER MISCELLANEOUS SCHOOLS AND INSTRUCTION",
-    "totalObligated": 4276343.65,
-    "awardCount": 1
+    "totalObligated": 4525166.61,
+    "awardCount": 3
+  },
+  {
+    "naicsCode": "336120",
+    "naicsDescription": "HEAVY DUTY TRUCK MANUFACTURING",
+    "totalObligated": 4350309,
+    "awardCount": 6
+  },
+  {
+    "naicsCode": "221310",
+    "naicsDescription": "WATER SUPPLY AND IRRIGATION SYSTEMS",
+    "totalObligated": 4251388.64,
+    "awardCount": 10
   },
   {
     "naicsCode": "541360",
@@ -564,40 +666,64 @@
     "awardCount": 4
   },
   {
-    "naicsCode": "311615",
-    "naicsDescription": "POULTRY PROCESSING",
-    "totalObligated": 4161329.6,
-    "awardCount": 2
+    "naicsCode": "334510",
+    "naicsDescription": "ELECTROMEDICAL AND ELECTROTHERAPEUTIC APPARATUS MANUFACTURING",
+    "totalObligated": 4167472.18,
+    "awardCount": 14
   },
   {
-    "naicsCode": "221310",
-    "naicsDescription": "WATER SUPPLY AND IRRIGATION SYSTEMS",
-    "totalObligated": 4018138.97,
-    "awardCount": 7
+    "naicsCode": "481211",
+    "naicsDescription": "NONSCHEDULED CHARTERED PASSENGER AIR TRANSPORTATION",
+    "totalObligated": 4167026.95,
+    "awardCount": 17
   },
   {
-    "naicsCode": "336120",
-    "naicsDescription": "HEAVY DUTY TRUCK MANUFACTURING",
-    "totalObligated": 3909136,
+    "naicsCode": "923120",
+    "naicsDescription": "ADMINISTRATION OF PUBLIC HEALTH PROGRAMS",
+    "totalObligated": 4111725.44,
+    "awardCount": 12
+  },
+  {
+    "naicsCode": "444110",
+    "naicsDescription": "HOME CENTERS",
+    "totalObligated": 4063952.36,
+    "awardCount": 914
+  },
+  {
+    "naicsCode": "541513",
+    "naicsDescription": "COMPUTER FACILITIES MANAGEMENT SERVICES",
+    "totalObligated": 4049259.07,
     "awardCount": 4
   },
   {
-    "naicsCode": "339113",
-    "naicsDescription": "SURGICAL APPLIANCE AND SUPPLIES MANUFACTURING",
-    "totalObligated": 3886415.27,
-    "awardCount": 75
+    "naicsCode": "311999",
+    "naicsDescription": "ALL OTHER MISCELLANEOUS FOOD MANUFACTURING",
+    "totalObligated": 3892217.38,
+    "awardCount": 66
   },
   {
-    "naicsCode": "334510",
-    "naicsDescription": "ELECTROMEDICAL AND ELECTROTHERAPEUTIC APPARATUS MANUFACTURING",
-    "totalObligated": 3855742.07,
-    "awardCount": 7
+    "naicsCode": "541820",
+    "naicsDescription": "PUBLIC RELATIONS AGENCIES",
+    "totalObligated": 3848910.7,
+    "awardCount": 1
   },
   {
-    "naicsCode": "325412",
-    "naicsDescription": "PHARMACEUTICAL PREPARATION MANUFACTURING",
-    "totalObligated": 3630047.78,
-    "awardCount": 39
+    "naicsCode": "339115",
+    "naicsDescription": "OPHTHALMIC GOODS MANUFACTURING",
+    "totalObligated": 3726196.76,
+    "awardCount": 16
+  },
+  {
+    "naicsCode": "561990",
+    "naicsDescription": "ALL OTHER SUPPORT SERVICES",
+    "totalObligated": 3643103.03,
+    "awardCount": 8
+  },
+  {
+    "naicsCode": "423450",
+    "naicsDescription": "MEDICAL, DENTAL, AND HOSPITAL EQUIPMENT AND SUPPLIES MERCHANT WHOLESALERS",
+    "totalObligated": 3630182.27,
+    "awardCount": 14
   },
   {
     "naicsCode": "311513",
@@ -606,10 +732,22 @@
     "awardCount": 1
   },
   {
-    "naicsCode": "923120",
-    "naicsDescription": "ADMINISTRATION OF PUBLIC HEALTH PROGRAMS",
-    "totalObligated": 3168867.85,
-    "awardCount": 9
+    "naicsCode": "541110",
+    "naicsDescription": "OFFICES OF LAWYERS",
+    "totalObligated": 3462006.02,
+    "awardCount": 7
+  },
+  {
+    "naicsCode": "238290",
+    "naicsDescription": "OTHER BUILDING EQUIPMENT CONTRACTORS",
+    "totalObligated": 3381424.24,
+    "awardCount": 5
+  },
+  {
+    "naicsCode": "517911",
+    "naicsDescription": "TELECOMMUNICATIONS RESELLERS",
+    "totalObligated": 3122427.67,
+    "awardCount": 1
   },
   {
     "naicsCode": "531311",
@@ -618,16 +756,28 @@
     "awardCount": 5
   },
   {
-    "naicsCode": "481211",
-    "naicsDescription": "NONSCHEDULED CHARTERED PASSENGER AIR TRANSPORTATION",
-    "totalObligated": 3030657.12,
-    "awardCount": 12
+    "naicsCode": "325413",
+    "naicsDescription": "IN-VITRO DIAGNOSTIC SUBSTANCE MANUFACTURING",
+    "totalObligated": 2971518.16,
+    "awardCount": 16
   },
   {
-    "naicsCode": "541110",
-    "naicsDescription": "OFFICES OF LAWYERS",
-    "totalObligated": 2814819.38,
+    "naicsCode": "624190",
+    "naicsDescription": "OTHER INDIVIDUAL AND FAMILY SERVICES",
+    "totalObligated": 2879146.35,
     "awardCount": 4
+  },
+  {
+    "naicsCode": "811310",
+    "naicsDescription": "COMMERCIAL AND INDUSTRIAL MACHINERY AND EQUIPMENT (EXCEPT AUTOMOTIVE AND ELECTRONIC) REPAIR AND MAINTENANCE",
+    "totalObligated": 2840649.69,
+    "awardCount": 28
+  },
+  {
+    "naicsCode": "561710",
+    "naicsDescription": "EXTERMINATING AND PEST CONTROL SERVICES",
+    "totalObligated": 2739749.22,
+    "awardCount": 7
   },
   {
     "naicsCode": "311422",
@@ -636,16 +786,22 @@
     "awardCount": 1
   },
   {
+    "naicsCode": "326111",
+    "naicsDescription": "PLASTICS BAG MANUFACTURING",
+    "totalObligated": 2632964.36,
+    "awardCount": 60
+  },
+  {
     "naicsCode": "327991",
     "naicsDescription": "CUT STONE AND STONE PRODUCT MANUFACTURING",
     "totalObligated": 2614682.16,
     "awardCount": 1
   },
   {
-    "naicsCode": "519130",
-    "naicsDescription": "INTERNET PUBLISHING AND BROADCASTING AND WEB SEARCH PORTALS",
-    "totalObligated": 2534719.69,
-    "awardCount": 5
+    "naicsCode": "623220",
+    "naicsDescription": "RESIDENTIAL MENTAL HEALTH AND SUBSTANCE ABUSE FACILITIES",
+    "totalObligated": 2594679.48,
+    "awardCount": 6
   },
   {
     "naicsCode": "621610",
@@ -654,46 +810,46 @@
     "awardCount": 2
   },
   {
+    "naicsCode": "562111",
+    "naicsDescription": "SOLID WASTE COLLECTION",
+    "totalObligated": 2500949.24,
+    "awardCount": 17
+  },
+  {
     "naicsCode": "517311",
     "naicsDescription": "WIRED TELECOMMUNICATIONS CARRIERS",
     "totalObligated": 2499697.4,
     "awardCount": 2
   },
   {
-    "naicsCode": "325413",
-    "naicsDescription": "IN-VITRO DIAGNOSTIC SUBSTANCE MANUFACTURING",
-    "totalObligated": 2492293.28,
-    "awardCount": 12
-  },
-  {
     "naicsCode": "334519",
     "naicsDescription": "OTHER MEASURING AND CONTROLLING DEVICE MANUFACTURING",
-    "totalObligated": 2403208.04,
+    "totalObligated": 2472693.42,
+    "awardCount": 10
+  },
+  {
+    "naicsCode": "541380",
+    "naicsDescription": "TESTING LABORATORIES AND SERVICES",
+    "totalObligated": 2099278.56,
+    "awardCount": 20
+  },
+  {
+    "naicsCode": "621991",
+    "naicsDescription": "BLOOD AND ORGAN BANKS",
+    "totalObligated": 2097269.91,
+    "awardCount": 7
+  },
+  {
+    "naicsCode": "623110",
+    "naicsDescription": "NURSING CARE FACILITIES (SKILLED NURSING FACILITIES)",
+    "totalObligated": 1931841.25,
     "awardCount": 5
   },
   {
-    "naicsCode": "561990",
-    "naicsDescription": "ALL OTHER SUPPORT SERVICES",
-    "totalObligated": 2245749.39,
-    "awardCount": 6
-  },
-  {
-    "naicsCode": "339115",
-    "naicsDescription": "OPHTHALMIC GOODS MANUFACTURING",
-    "totalObligated": 2189203.19,
-    "awardCount": 12
-  },
-  {
-    "naicsCode": "561611",
-    "naicsDescription": "INVESTIGATION AND PERSONAL BACKGROUND CHECK SERVICES",
-    "totalObligated": 2117283.72,
-    "awardCount": 3
-  },
-  {
-    "naicsCode": "484210",
-    "naicsDescription": "USED HOUSEHOLD AND OFFICE GOODS MOVING",
-    "totalObligated": 1986679.78,
-    "awardCount": 2
+    "naicsCode": "336211",
+    "naicsDescription": "MOTOR VEHICLE BODY MANUFACTURING",
+    "totalObligated": 1889330,
+    "awardCount": 9
   },
   {
     "naicsCode": "624229",
@@ -702,27 +858,63 @@
     "awardCount": 1
   },
   {
-    "naicsCode": "541380",
-    "naicsDescription": "TESTING LABORATORIES AND SERVICES",
-    "totalObligated": 1688257.42,
-    "awardCount": 15
+    "naicsCode": "621512",
+    "naicsDescription": "DIAGNOSTIC IMAGING CENTERS",
+    "totalObligated": 1713076.87,
+    "awardCount": 3
   },
   {
-    "naicsCode": "562111",
-    "naicsDescription": "SOLID WASTE COLLECTION",
-    "totalObligated": 1552783.27,
-    "awardCount": 8
+    "naicsCode": "325120",
+    "naicsDescription": "INDUSTRIAL GAS MANUFACTURING",
+    "totalObligated": 1692456.89,
+    "awardCount": 13
   },
   {
-    "naicsCode": "811310",
-    "naicsDescription": "COMMERCIAL AND INDUSTRIAL MACHINERY AND EQUIPMENT (EXCEPT AUTOMOTIVE AND ELECTRONIC) REPAIR AND MAINTENANCE",
-    "totalObligated": 1543755.4,
-    "awardCount": 19
+    "naicsCode": "337122",
+    "naicsDescription": "NONUPHOLSTERED WOOD HOUSEHOLD FURNITURE MANUFACTURING",
+    "totalObligated": 1667221.04,
+    "awardCount": 6
+  },
+  {
+    "naicsCode": "333611",
+    "naicsDescription": "TURBINE AND TURBINE GENERATOR SET UNITS MANUFACTURING",
+    "totalObligated": 1647016.08,
+    "awardCount": 1
+  },
+  {
+    "naicsCode": "512110",
+    "naicsDescription": "MOTION PICTURE AND VIDEO PRODUCTION",
+    "totalObligated": 1632164.61,
+    "awardCount": 1
+  },
+  {
+    "naicsCode": "337215",
+    "naicsDescription": "SHOWCASE, PARTITION, SHELVING, AND LOCKER MANUFACTURING",
+    "totalObligated": 1590600.7,
+    "awardCount": 12
   },
   {
     "naicsCode": "517410",
     "naicsDescription": "SATELLITE TELECOMMUNICATIONS",
-    "totalObligated": 1542880.18,
+    "totalObligated": 1562380.18,
+    "awardCount": 2
+  },
+  {
+    "naicsCode": "721110",
+    "naicsDescription": "HOTELS (EXCEPT CASINO HOTELS) AND MOTELS",
+    "totalObligated": 1527849.79,
+    "awardCount": 18
+  },
+  {
+    "naicsCode": "811219",
+    "naicsDescription": "OTHER ELECTRONIC AND PRECISION EQUIPMENT REPAIR AND MAINTENANCE",
+    "totalObligated": 1506734.84,
+    "awardCount": 5
+  },
+  {
+    "naicsCode": "519210",
+    "naicsDescription": "LIBRARIES AND ARCHIVES",
+    "totalObligated": 1502001.51,
     "awardCount": 1
   },
   {
@@ -732,40 +924,28 @@
     "awardCount": 2
   },
   {
-    "naicsCode": "311421",
-    "naicsDescription": "FRUIT AND VEGETABLE CANNING",
-    "totalObligated": 1477090.91,
-    "awardCount": 3
-  },
-  {
-    "naicsCode": "325120",
-    "naicsDescription": "INDUSTRIAL GAS MANUFACTURING",
-    "totalObligated": 1397215.39,
-    "awardCount": 11
-  },
-  {
-    "naicsCode": "423450",
-    "naicsDescription": "MEDICAL, DENTAL, AND HOSPITAL EQUIPMENT AND SUPPLIES MERCHANT WHOLESALERS",
-    "totalObligated": 1359930.12,
-    "awardCount": 7
-  },
-  {
-    "naicsCode": "811219",
-    "naicsDescription": "OTHER ELECTRONIC AND PRECISION EQUIPMENT REPAIR AND MAINTENANCE",
-    "totalObligated": 1323728.84,
+    "naicsCode": "811212",
+    "naicsDescription": "COMPUTER AND OFFICE MACHINE REPAIR AND MAINTENANCE",
+    "totalObligated": 1462684.05,
     "awardCount": 4
   },
   {
-    "naicsCode": "337215",
-    "naicsDescription": "SHOWCASE, PARTITION, SHELVING, AND LOCKER MANUFACTURING",
-    "totalObligated": 1286060.57,
-    "awardCount": 9
+    "naicsCode": "326199",
+    "naicsDescription": "ALL OTHER PLASTICS PRODUCT MANUFACTURING",
+    "totalObligated": 1435834.45,
+    "awardCount": 5
   },
   {
-    "naicsCode": "811212",
-    "naicsDescription": "COMPUTER AND OFFICE MACHINE REPAIR AND MAINTENANCE",
-    "totalObligated": 1265531.35,
-    "awardCount": 3
+    "naicsCode": "221210",
+    "naicsDescription": "NATURAL GAS DISTRIBUTION",
+    "totalObligated": 1417035.9,
+    "awardCount": 2
+  },
+  {
+    "naicsCode": "334210",
+    "naicsDescription": "TELEPHONE APPARATUS MANUFACTURING",
+    "totalObligated": 1324688.76,
+    "awardCount": 1
   },
   {
     "naicsCode": "561421",
@@ -774,28 +954,10 @@
     "awardCount": 2
   },
   {
-    "naicsCode": "444110",
-    "naicsDescription": "HOME CENTERS",
-    "totalObligated": 1246957.41,
-    "awardCount": 369
-  },
-  {
-    "naicsCode": "623110",
-    "naicsDescription": "NURSING CARE FACILITIES (SKILLED NURSING FACILITIES)",
-    "totalObligated": 1241897.5,
-    "awardCount": 4
-  },
-  {
     "naicsCode": "624221",
     "naicsDescription": "TEMPORARY SHELTERS",
     "totalObligated": 1218187.4,
     "awardCount": 3
-  },
-  {
-    "naicsCode": "311999",
-    "naicsDescription": "ALL OTHER MISCELLANEOUS FOOD MANUFACTURING",
-    "totalObligated": 1164936.7,
-    "awardCount": 18
   },
   {
     "naicsCode": "485999",
@@ -810,10 +972,28 @@
     "awardCount": 8
   },
   {
+    "naicsCode": "324110",
+    "naicsDescription": "PETROLEUM REFINERIES",
+    "totalObligated": 1147578.96,
+    "awardCount": 7
+  },
+  {
+    "naicsCode": "311411",
+    "naicsDescription": "FROZEN FRUIT, JUICE, AND VEGETABLE MANUFACTURING",
+    "totalObligated": 1124453.44,
+    "awardCount": 1
+  },
+  {
     "naicsCode": "443120",
     "naicsDescription": "COMPUTER AND SOFTWARE STORES",
     "totalObligated": 1094792.95,
     "awardCount": 2
+  },
+  {
+    "naicsCode": "621910",
+    "naicsDescription": "AMBULANCE SERVICES",
+    "totalObligated": 1070365.4,
+    "awardCount": 5
   },
   {
     "naicsCode": "541910",
@@ -822,10 +1002,16 @@
     "awardCount": 1
   },
   {
-    "naicsCode": "336211",
-    "naicsDescription": "MOTOR VEHICLE BODY MANUFACTURING",
-    "totalObligated": 1053360,
-    "awardCount": 6
+    "naicsCode": "561492",
+    "naicsDescription": "COURT REPORTING AND STENOTYPE SERVICES",
+    "totalObligated": 1020865.6,
+    "awardCount": 14
+  },
+  {
+    "naicsCode": "517111",
+    "naicsDescription": "WIRED TELECOMMUNICATIONS CARRIERS",
+    "totalObligated": 985237.05,
+    "awardCount": 12
   },
   {
     "naicsCode": "332311",
@@ -834,10 +1020,16 @@
     "awardCount": 2
   },
   {
-    "naicsCode": "621991",
-    "naicsDescription": "BLOOD AND ORGAN BANKS",
-    "totalObligated": 932997.89,
-    "awardCount": 4
+    "naicsCode": "339940",
+    "naicsDescription": "OFFICE SUPPLIES (EXCEPT PAPER) MANUFACTURING",
+    "totalObligated": 961735.38,
+    "awardCount": 346
+  },
+  {
+    "naicsCode": "488190",
+    "naicsDescription": "OTHER SUPPORT ACTIVITIES FOR AIR TRANSPORTATION",
+    "totalObligated": 937297.21,
+    "awardCount": 7
   },
   {
     "naicsCode": "325320",
@@ -846,16 +1038,34 @@
     "awardCount": 1
   },
   {
+    "naicsCode": "812331",
+    "naicsDescription": "LINEN SUPPLY",
+    "totalObligated": 914583.35,
+    "awardCount": 2
+  },
+  {
+    "naicsCode": "238990",
+    "naicsDescription": "ALL OTHER SPECIALTY TRADE CONTRACTORS",
+    "totalObligated": 900229.73,
+    "awardCount": 7
+  },
+  {
+    "naicsCode": "541613",
+    "naicsDescription": "MARKETING CONSULTING SERVICES",
+    "totalObligated": 886000,
+    "awardCount": 2
+  },
+  {
     "naicsCode": "524113",
     "naicsDescription": "DIRECT LIFE INSURANCE CARRIERS",
     "totalObligated": 885376.48,
     "awardCount": 2
   },
   {
-    "naicsCode": "541219",
-    "naicsDescription": "OTHER ACCOUNTING SERVICES",
-    "totalObligated": 825136.49,
-    "awardCount": 2
+    "naicsCode": "425120",
+    "naicsDescription": "WHOLESALE TRADE AGENTS AND BROKERS",
+    "totalObligated": 874244.3,
+    "awardCount": 3
   },
   {
     "naicsCode": "611710",
@@ -864,58 +1074,46 @@
     "awardCount": 2
   },
   {
-    "naicsCode": "624190",
-    "naicsDescription": "OTHER INDIVIDUAL AND FAMILY SERVICES",
-    "totalObligated": 816353.75,
-    "awardCount": 2
+    "naicsCode": "423430",
+    "naicsDescription": "COMPUTER AND COMPUTER PERIPHERAL EQUIPMENT AND SOFTWARE MERCHANT WHOLESALERS",
+    "totalObligated": 814621.21,
+    "awardCount": 3
   },
   {
-    "naicsCode": "324110",
-    "naicsDescription": "PETROLEUM REFINERIES",
-    "totalObligated": 797364.36,
-    "awardCount": 4
+    "naicsCode": "541370",
+    "naicsDescription": "SURVEYING AND MAPPING (EXCEPT GEOPHYSICAL) SERVICES",
+    "totalObligated": 765800.03,
+    "awardCount": 6
   },
   {
-    "naicsCode": "721110",
-    "naicsDescription": "HOTELS (EXCEPT CASINO HOTELS) AND MOTELS",
-    "totalObligated": 768425.79,
-    "awardCount": 14
-  },
-  {
-    "naicsCode": "562119",
-    "naicsDescription": "OTHER WASTE COLLECTION",
-    "totalObligated": 751141,
-    "awardCount": 2
-  },
-  {
-    "naicsCode": "221210",
-    "naicsDescription": "NATURAL GAS DISTRIBUTION",
-    "totalObligated": 750092.24,
+    "naicsCode": "335311",
+    "naicsDescription": "POWER, DISTRIBUTION, AND SPECIALTY TRANSFORMER MANUFACTURING",
+    "totalObligated": 745721,
     "awardCount": 1
   },
   {
-    "naicsCode": "621512",
-    "naicsDescription": "DIAGNOSTIC IMAGING CENTERS",
-    "totalObligated": 740800,
-    "awardCount": 1
+    "naicsCode": "513199",
+    "naicsDescription": "ALL OTHER PUBLISHERS",
+    "totalObligated": 732890.59,
+    "awardCount": 3
   },
   {
     "naicsCode": "621420",
     "naicsDescription": "OUTPATIENT MENTAL HEALTH AND SUBSTANCE ABUSE CENTERS",
-    "totalObligated": 685787.69,
-    "awardCount": 12
+    "totalObligated": 724615.41,
+    "awardCount": 13
   },
   {
-    "naicsCode": "517121",
-    "naicsDescription": "TELECOMMUNICATIONS RESELLERS",
-    "totalObligated": 662140.5,
-    "awardCount": 3
+    "naicsCode": "332510",
+    "naicsDescription": "HARDWARE MANUFACTURING",
+    "totalObligated": 697769.42,
+    "awardCount": 381
   },
   {
     "naicsCode": "811114",
     "naicsDescription": "SPECIALIZED AUTOMOTIVE REPAIR",
-    "totalObligated": 659743.15,
-    "awardCount": 1
+    "totalObligated": 682133.8,
+    "awardCount": 2
   },
   {
     "naicsCode": "221112",
@@ -924,16 +1122,10 @@
     "awardCount": 2
   },
   {
-    "naicsCode": "238990",
-    "naicsDescription": "ALL OTHER SPECIALTY TRADE CONTRACTORS",
-    "totalObligated": 636399.73,
+    "naicsCode": "333921",
+    "naicsDescription": "ELEVATOR AND MOVING STAIRWAY MANUFACTURING",
+    "totalObligated": 649355.97,
     "awardCount": 5
-  },
-  {
-    "naicsCode": "541513",
-    "naicsDescription": "COMPUTER FACILITIES MANAGEMENT SERVICES",
-    "totalObligated": 633389.8,
-    "awardCount": 1
   },
   {
     "naicsCode": "541214",
@@ -942,28 +1134,34 @@
     "awardCount": 1
   },
   {
-    "naicsCode": "333921",
-    "naicsDescription": "ELEVATOR AND MOVING STAIRWAY MANUFACTURING",
-    "totalObligated": 609438.63,
-    "awardCount": 3
+    "naicsCode": "333248",
+    "naicsDescription": "ALL OTHER INDUSTRIAL MACHINERY MANUFACTURING",
+    "totalObligated": 601581.27,
+    "awardCount": 2
   },
   {
-    "naicsCode": "541370",
-    "naicsDescription": "SURVEYING AND MAPPING (EXCEPT GEOPHYSICAL) SERVICES",
-    "totalObligated": 578570,
+    "naicsCode": "112990",
+    "naicsDescription": "ALL OTHER ANIMAL PRODUCTION",
+    "totalObligated": 570873.8,
+    "awardCount": 6
+  },
+  {
+    "naicsCode": "333914",
+    "naicsDescription": "MEASURING, DISPENSING, AND OTHER PUMPING EQUIPMENT MANUFACTURING",
+    "totalObligated": 548788.53,
+    "awardCount": 1
+  },
+  {
+    "naicsCode": "562991",
+    "naicsDescription": "SEPTIC TANK AND RELATED SERVICES",
+    "totalObligated": 532586.09,
+    "awardCount": 6
+  },
+  {
+    "naicsCode": "561790",
+    "naicsDescription": "OTHER SERVICES TO BUILDINGS AND DWELLINGS",
+    "totalObligated": 507277.78,
     "awardCount": 5
-  },
-  {
-    "naicsCode": "326199",
-    "naicsDescription": "ALL OTHER PLASTICS PRODUCT MANUFACTURING",
-    "totalObligated": 571906.45,
-    "awardCount": 4
-  },
-  {
-    "naicsCode": "561492",
-    "naicsDescription": "COURT REPORTING AND STENOTYPE SERVICES",
-    "totalObligated": 538794.83,
-    "awardCount": 8
   },
   {
     "naicsCode": "238310",
@@ -972,10 +1170,10 @@
     "awardCount": 1
   },
   {
-    "naicsCode": "621910",
-    "naicsDescription": "AMBULANCE SERVICES",
-    "totalObligated": 497795.06,
-    "awardCount": 3
+    "naicsCode": "331222",
+    "naicsDescription": "STEEL WIRE DRAWING",
+    "totalObligated": 481308,
+    "awardCount": 1
   },
   {
     "naicsCode": "541350",
@@ -984,22 +1182,52 @@
     "awardCount": 5
   },
   {
+    "naicsCode": "333415",
+    "naicsDescription": "AIR-CONDITIONING AND WARM AIR HEATING EQUIPMENT AND COMMERCIAL AND INDUSTRIAL REFRIGERATION EQUIPMENT MANUFACTURING",
+    "totalObligated": 470134.52,
+    "awardCount": 5
+  },
+  {
+    "naicsCode": "315990",
+    "naicsDescription": "APPAREL ACCESSORIES AND OTHER APPAREL MANUFACTURING",
+    "totalObligated": 466070.14,
+    "awardCount": 7
+  },
+  {
+    "naicsCode": "493190",
+    "naicsDescription": "OTHER WAREHOUSING AND STORAGE",
+    "totalObligated": 453970.63,
+    "awardCount": 187
+  },
+  {
     "naicsCode": "333310",
     "naicsDescription": "COMMERCIAL AND SERVICE INDUSTRY MACHINERY MANUFACTURING",
     "totalObligated": 452523.25,
     "awardCount": 1
   },
   {
-    "naicsCode": "562991",
-    "naicsDescription": "SEPTIC TANK AND RELATED SERVICES",
-    "totalObligated": 448853.48,
-    "awardCount": 5
+    "naicsCode": "441110",
+    "naicsDescription": "NEW CAR DEALERS",
+    "totalObligated": 441838,
+    "awardCount": 3
   },
   {
     "naicsCode": "335999",
     "naicsDescription": "ALL OTHER MISCELLANEOUS ELECTRICAL EQUIPMENT AND COMPONENT MANUFACTURING",
     "totalObligated": 417560,
     "awardCount": 2
+  },
+  {
+    "naicsCode": "485991",
+    "naicsDescription": "SPECIAL NEEDS TRANSPORTATION",
+    "totalObligated": 415091.2,
+    "awardCount": 2
+  },
+  {
+    "naicsCode": "511120",
+    "naicsDescription": "PERIODICAL PUBLISHERS",
+    "totalObligated": 406181.54,
+    "awardCount": 3
   },
   {
     "naicsCode": "561410",
@@ -1023,13 +1251,13 @@
     "naicsCode": "611420",
     "naicsDescription": "COMPUTER TRAINING",
     "totalObligated": 391117.2,
-    "awardCount": 1
+    "awardCount": 2
   },
   {
-    "naicsCode": "332510",
-    "naicsDescription": "HARDWARE MANUFACTURING",
-    "totalObligated": 384590.96,
-    "awardCount": 171
+    "naicsCode": "311511",
+    "naicsDescription": "FLUID MILK MANUFACTURING",
+    "totalObligated": 390925.66,
+    "awardCount": 5
   },
   {
     "naicsCode": "928120",
@@ -1038,16 +1266,28 @@
     "awardCount": 2
   },
   {
-    "naicsCode": "493190",
-    "naicsDescription": "OTHER WAREHOUSING AND STORAGE",
-    "totalObligated": 378763.45,
-    "awardCount": 157
-  },
-  {
     "naicsCode": "813110",
     "naicsDescription": "RELIGIOUS ORGANIZATIONS",
     "totalObligated": 371440,
     "awardCount": 2
+  },
+  {
+    "naicsCode": "562112",
+    "naicsDescription": "HAZARDOUS WASTE COLLECTION",
+    "totalObligated": 366974.88,
+    "awardCount": 4
+  },
+  {
+    "naicsCode": "339116",
+    "naicsDescription": "DENTAL LABORATORIES",
+    "totalObligated": 351787.41,
+    "awardCount": 7
+  },
+  {
+    "naicsCode": "812910",
+    "naicsDescription": "PET CARE (EXCEPT VETERINARY) SERVICES",
+    "totalObligated": 351214.3,
+    "awardCount": 1
   },
   {
     "naicsCode": "333618",
@@ -1068,22 +1308,10 @@
     "awardCount": 1
   },
   {
-    "naicsCode": "513199",
-    "naicsDescription": "ALL OTHER PUBLISHERS",
-    "totalObligated": 336013,
-    "awardCount": 1
-  },
-  {
-    "naicsCode": "441110",
-    "naicsDescription": "NEW CAR DEALERS",
-    "totalObligated": 328900,
-    "awardCount": 2
-  },
-  {
-    "naicsCode": "488190",
-    "naicsDescription": "OTHER SUPPORT ACTIVITIES FOR AIR TRANSPORTATION",
-    "totalObligated": 323937.43,
-    "awardCount": 4
+    "naicsCode": "332911",
+    "naicsDescription": "INDUSTRIAL VALVE MANUFACTURING",
+    "totalObligated": 337175,
+    "awardCount": 3
   },
   {
     "naicsCode": "492210",
@@ -1098,16 +1326,10 @@
     "awardCount": 3
   },
   {
-    "naicsCode": "511120",
-    "naicsDescription": "PERIODICAL PUBLISHERS",
-    "totalObligated": 310102.06,
-    "awardCount": 2
-  },
-  {
-    "naicsCode": "485991",
-    "naicsDescription": "SPECIAL NEEDS TRANSPORTATION",
-    "totalObligated": 299995,
-    "awardCount": 1
+    "naicsCode": "484220",
+    "naicsDescription": "SPECIALIZED FREIGHT (EXCEPT USED GOODS) TRUCKING, LOCAL",
+    "totalObligated": 297766,
+    "awardCount": 3
   },
   {
     "naicsCode": "332710",
@@ -1116,16 +1338,16 @@
     "awardCount": 2
   },
   {
-    "naicsCode": "561710",
-    "naicsDescription": "EXTERMINATING AND PEST CONTROL SERVICES",
-    "totalObligated": 294138.7,
-    "awardCount": 4
+    "naicsCode": "332216",
+    "naicsDescription": "SAW BLADE AND HANDTOOL MANUFACTURING",
+    "totalObligated": 286852.84,
+    "awardCount": 884
   },
   {
-    "naicsCode": "517111",
-    "naicsDescription": "WIRED TELECOMMUNICATIONS CARRIERS",
-    "totalObligated": 289187.48,
-    "awardCount": 6
+    "naicsCode": "423850",
+    "naicsDescription": "SERVICE ESTABLISHMENT EQUIPMENT AND SUPPLIES MERCHANT WHOLESALERS",
+    "totalObligated": 285190.84,
+    "awardCount": 683
   },
   {
     "naicsCode": "485310",
@@ -1152,52 +1374,28 @@
     "awardCount": 3
   },
   {
-    "naicsCode": "311511",
-    "naicsDescription": "FLUID MILK MANUFACTURING",
-    "totalObligated": 262020,
-    "awardCount": 3
-  },
-  {
     "naicsCode": "312113",
     "naicsDescription": "ICE MANUFACTURING",
     "totalObligated": 260777.52,
     "awardCount": 1
   },
   {
-    "naicsCode": "562112",
-    "naicsDescription": "HAZARDOUS WASTE COLLECTION",
-    "totalObligated": 256937.88,
-    "awardCount": 3
-  },
-  {
-    "naicsCode": "333415",
-    "naicsDescription": "AIR-CONDITIONING AND WARM AIR HEATING EQUIPMENT AND COMMERCIAL AND INDUSTRIAL REFRIGERATION EQUIPMENT MANUFACTURING",
-    "totalObligated": 256900.54,
-    "awardCount": 1
-  },
-  {
-    "naicsCode": "623220",
-    "naicsDescription": "RESIDENTIAL MENTAL HEALTH AND SUBSTANCE ABUSE FACILITIES",
-    "totalObligated": 244716.88,
+    "naicsCode": "333924",
+    "naicsDescription": "INDUSTRIAL TRUCK, TRACTOR, TRAILER, AND STACKER MACHINERY MANUFACTURING",
+    "totalObligated": 233012.56,
     "awardCount": 2
   },
   {
-    "naicsCode": "423850",
-    "naicsDescription": "SERVICE ESTABLISHMENT EQUIPMENT AND SUPPLIES MERCHANT WHOLESALERS",
-    "totalObligated": 235705.31,
-    "awardCount": 520
+    "naicsCode": "333316",
+    "naicsDescription": "PHOTOGRAPHIC AND PHOTOCOPYING EQUIPMENT MANUFACTURING",
+    "totalObligated": 222666.39,
+    "awardCount": 5
   },
   {
-    "naicsCode": "315990",
-    "naicsDescription": "APPAREL ACCESSORIES AND OTHER APPAREL MANUFACTURING",
-    "totalObligated": 231291.1,
+    "naicsCode": "311812",
+    "naicsDescription": "COMMERCIAL BAKERIES",
+    "totalObligated": 215060.43,
     "awardCount": 4
-  },
-  {
-    "naicsCode": "339940",
-    "naicsDescription": "OFFICE SUPPLIES (EXCEPT PAPER) MANUFACTURING",
-    "totalObligated": 226385.68,
-    "awardCount": 75
   },
   {
     "naicsCode": "336612",
@@ -1212,16 +1410,28 @@
     "awardCount": 3
   },
   {
+    "naicsCode": "444130",
+    "naicsDescription": "HARDWARE STORES",
+    "totalObligated": 190645.98,
+    "awardCount": 109
+  },
+  {
+    "naicsCode": "562998",
+    "naicsDescription": "ALL OTHER MISCELLANEOUS WASTE MANAGEMENT SERVICES",
+    "totalObligated": 187090.83,
+    "awardCount": 3
+  },
+  {
+    "naicsCode": "813920",
+    "naicsDescription": "PROFESSIONAL ORGANIZATIONS",
+    "totalObligated": 185606,
+    "awardCount": 4
+  },
+  {
     "naicsCode": "221320",
     "naicsDescription": "SEWAGE TREATMENT FACILITIES",
     "totalObligated": 180000,
     "awardCount": 1
-  },
-  {
-    "naicsCode": "333316",
-    "naicsDescription": "PHOTOGRAPHIC AND PHOTOCOPYING EQUIPMENT MANUFACTURING",
-    "totalObligated": 179483.27,
-    "awardCount": 3
   },
   {
     "naicsCode": "531210",
@@ -1230,15 +1440,21 @@
     "awardCount": 8
   },
   {
-    "naicsCode": "337122",
-    "naicsDescription": "NONUPHOLSTERED WOOD HOUSEHOLD FURNITURE MANUFACTURING",
-    "totalObligated": 177913.54,
+    "naicsCode": "811111",
+    "naicsDescription": "GENERAL AUTOMOTIVE REPAIR",
+    "totalObligated": 178367.5,
     "awardCount": 5
   },
   {
-    "naicsCode": "336112",
-    "naicsDescription": "LIGHT TRUCK AND UTILITY VEHICLE MANUFACTURING",
-    "totalObligated": 164778.87,
+    "naicsCode": "339999",
+    "naicsDescription": "ALL OTHER MISCELLANEOUS MANUFACTURING",
+    "totalObligated": 167767.57,
+    "awardCount": 10
+  },
+  {
+    "naicsCode": "238160",
+    "naicsDescription": "ROOFING CONTRACTORS",
+    "totalObligated": 167087.79,
     "awardCount": 3
   },
   {
@@ -1248,28 +1464,28 @@
     "awardCount": 1
   },
   {
-    "naicsCode": "813920",
-    "naicsDescription": "PROFESSIONAL ORGANIZATIONS",
-    "totalObligated": 162136,
-    "awardCount": 3
+    "naicsCode": "212321",
+    "naicsDescription": "CONSTRUCTION SAND AND GRAVEL MINING",
+    "totalObligated": 159775.95,
+    "awardCount": 2
   },
   {
-    "naicsCode": "811111",
-    "naicsDescription": "GENERAL AUTOMOTIVE REPAIR",
-    "totalObligated": 159903.9,
-    "awardCount": 4
-  },
-  {
-    "naicsCode": "812331",
-    "naicsDescription": "LINEN SUPPLY",
-    "totalObligated": 154583.35,
-    "awardCount": 1
+    "naicsCode": "532420",
+    "naicsDescription": "OFFICE MACHINERY AND EQUIPMENT RENTAL AND LEASING",
+    "totalObligated": 152490.86,
+    "awardCount": 5
   },
   {
     "naicsCode": "337127",
     "naicsDescription": "INSTITUTIONAL FURNITURE MANUFACTURING",
     "totalObligated": 150614.06,
     "awardCount": 1
+  },
+  {
+    "naicsCode": "311991",
+    "naicsDescription": "PERISHABLE PREPARED FOOD MANUFACTURING",
+    "totalObligated": 149149.83,
+    "awardCount": 2
   },
   {
     "naicsCode": "423610",
@@ -1292,7 +1508,7 @@
   {
     "naicsCode": "325611",
     "naicsDescription": "SOAP AND OTHER DETERGENT MANUFACTURING",
-    "totalObligated": 142618.21,
+    "totalObligated": 142759.34,
     "awardCount": 45
   },
   {
@@ -1302,22 +1518,22 @@
     "awardCount": 3
   },
   {
-    "naicsCode": "112990",
-    "naicsDescription": "ALL OTHER ANIMAL PRODUCTION",
-    "totalObligated": 141373.8,
-    "awardCount": 3
+    "naicsCode": "333413",
+    "naicsDescription": "INDUSTRIAL AND COMMERCIAL FAN AND BLOWER AND AIR PURIFICATION EQUIPMENT MANUFACTURING",
+    "totalObligated": 140214.57,
+    "awardCount": 1
+  },
+  {
+    "naicsCode": "453210",
+    "naicsDescription": "OFFICE SUPPLIES AND STATIONERY STORES",
+    "totalObligated": 138701.38,
+    "awardCount": 337
   },
   {
     "naicsCode": "541430",
     "naicsDescription": "GRAPHIC DESIGN SERVICES",
     "totalObligated": 137635.85,
     "awardCount": 1
-  },
-  {
-    "naicsCode": "238160",
-    "naicsDescription": "ROOFING CONTRACTORS",
-    "totalObligated": 137195.79,
-    "awardCount": 2
   },
   {
     "naicsCode": "113210",
@@ -1338,33 +1554,33 @@
     "awardCount": 2
   },
   {
-    "naicsCode": "561790",
-    "naicsDescription": "OTHER SERVICES TO BUILDINGS AND DWELLINGS",
-    "totalObligated": 121350,
+    "naicsCode": "523150",
+    "naicsDescription": "INVESTMENT BANKING AND SECURITIES INTERMEDIATION",
+    "totalObligated": 129003.5,
+    "awardCount": 1
+  },
+  {
+    "naicsCode": "922160",
+    "naicsDescription": "FIRE PROTECTION",
+    "totalObligated": 128491.84,
+    "awardCount": 3
+  },
+  {
+    "naicsCode": "334512",
+    "naicsDescription": "AUTOMATIC ENVIRONMENTAL CONTROL MANUFACTURING FOR RESIDENTIAL, COMMERCIAL, AND APPLIANCE USE",
+    "totalObligated": 123535.7,
     "awardCount": 2
   },
   {
-    "naicsCode": "423430",
-    "naicsDescription": "COMPUTER AND COMPUTER PERIPHERAL EQUIPMENT AND SOFTWARE MERCHANT WHOLESALERS",
-    "totalObligated": 120754.96,
-    "awardCount": 2
+    "naicsCode": "322230",
+    "naicsDescription": "STATIONERY PRODUCT MANUFACTURING",
+    "totalObligated": 120833.95,
+    "awardCount": 257
   },
   {
     "naicsCode": "332313",
     "naicsDescription": "PLATE WORK MANUFACTURING",
     "totalObligated": 119180,
-    "awardCount": 1
-  },
-  {
-    "naicsCode": "562998",
-    "naicsDescription": "ALL OTHER MISCELLANEOUS WASTE MANAGEMENT SERVICES",
-    "totalObligated": 114110.39,
-    "awardCount": 2
-  },
-  {
-    "naicsCode": "334512",
-    "naicsDescription": "AUTOMATIC ENVIRONMENTAL CONTROL MANUFACTURING FOR RESIDENTIAL, COMMERCIAL, AND APPLIANCE USE",
-    "totalObligated": 113454.6,
     "awardCount": 1
   },
   {
@@ -1380,6 +1596,30 @@
     "awardCount": 1
   },
   {
+    "naicsCode": "812332",
+    "naicsDescription": "INDUSTRIAL LAUNDERERS",
+    "totalObligated": 111014.73,
+    "awardCount": 3
+  },
+  {
+    "naicsCode": "334513",
+    "naicsDescription": "INSTRUMENTS AND RELATED PRODUCTS MANUFACTURING FOR MEASURING, DISPLAYING, AND CONTROLLING INDUSTRIAL PROCESS VARIABLES",
+    "totalObligated": 109555,
+    "awardCount": 2
+  },
+  {
+    "naicsCode": "333996",
+    "naicsDescription": "FLUID POWER PUMP AND MOTOR MANUFACTURING",
+    "totalObligated": 108130,
+    "awardCount": 1
+  },
+  {
+    "naicsCode": "333112",
+    "naicsDescription": "LAWN AND GARDEN TRACTOR AND HOME LAWN AND GARDEN EQUIPMENT MANUFACTURING",
+    "totalObligated": 107295.78,
+    "awardCount": 3
+  },
+  {
     "naicsCode": "517810",
     "naicsDescription": "ALL OTHER TELECOMMUNICATIONS",
     "totalObligated": 107069.49,
@@ -1392,10 +1632,22 @@
     "awardCount": 1
   },
   {
-    "naicsCode": "333924",
-    "naicsDescription": "INDUSTRIAL TRUCK, TRACTOR, TRAILER, AND STACKER MACHINERY MANUFACTURING",
-    "totalObligated": 99481.44,
-    "awardCount": 1
+    "naicsCode": "519190",
+    "naicsDescription": "ALL OTHER INFORMATION SERVICES",
+    "totalObligated": 100324,
+    "awardCount": 3
+  },
+  {
+    "naicsCode": "326140",
+    "naicsDescription": "POLYSTYRENE FOAM PRODUCT MANUFACTURING",
+    "totalObligated": 99840.09,
+    "awardCount": 118
+  },
+  {
+    "naicsCode": "562211",
+    "naicsDescription": "HAZARDOUS WASTE TREATMENT AND DISPOSAL",
+    "totalObligated": 99058.68,
+    "awardCount": 4
   },
   {
     "naicsCode": "532120",
@@ -1407,6 +1659,12 @@
     "naicsCode": "221118",
     "naicsDescription": "OTHER ELECTRIC POWER GENERATION",
     "totalObligated": 96597.3,
+    "awardCount": 3
+  },
+  {
+    "naicsCode": "524292",
+    "naicsDescription": "PHARMACY BENEFIT MANAGEMENT AND OTHER THIRD PARTY ADMINISTRATION OF INSURANCE AND PENSION FUNDS",
+    "totalObligated": 96454.1,
     "awardCount": 3
   },
   {
@@ -1434,27 +1692,21 @@
     "awardCount": 2
   },
   {
-    "naicsCode": "332911",
-    "naicsDescription": "INDUSTRIAL VALVE MANUFACTURING",
-    "totalObligated": 91050,
-    "awardCount": 2
+    "naicsCode": "337211",
+    "naicsDescription": "WOOD OFFICE FURNITURE MANUFACTURING",
+    "totalObligated": 89718.86,
+    "awardCount": 3
   },
   {
-    "naicsCode": "541613",
-    "naicsDescription": "MARKETING CONSULTING SERVICES",
-    "totalObligated": 91000,
+    "naicsCode": "531120",
+    "naicsDescription": "LESSORS OF NONRESIDENTIAL BUILDINGS (EXCEPT MINIWAREHOUSES)",
+    "totalObligated": 89667.68,
     "awardCount": 1
   },
   {
-    "naicsCode": "453210",
-    "naicsDescription": "OFFICE SUPPLIES AND STATIONERY STORES",
-    "totalObligated": 80860.07,
-    "awardCount": 247
-  },
-  {
-    "naicsCode": "425120",
-    "naicsDescription": "WHOLESALE TRADE AGENTS AND BROKERS",
-    "totalObligated": 78888.74,
+    "naicsCode": "325199",
+    "naicsDescription": "ALL OTHER BASIC ORGANIC CHEMICAL MANUFACTURING",
+    "totalObligated": 87343,
     "awardCount": 1
   },
   {
@@ -1470,22 +1722,10 @@
     "awardCount": 1
   },
   {
-    "naicsCode": "339999",
-    "naicsDescription": "ALL OTHER MISCELLANEOUS MANUFACTURING",
-    "totalObligated": 71777.54,
-    "awardCount": 4
-  },
-  {
-    "naicsCode": "444130",
-    "naicsDescription": "HARDWARE STORES",
-    "totalObligated": 70513.27,
-    "awardCount": 55
-  },
-  {
-    "naicsCode": "337211",
-    "naicsDescription": "WOOD OFFICE FURNITURE MANUFACTURING",
-    "totalObligated": 67923.57,
-    "awardCount": 2
+    "naicsCode": "424210",
+    "naicsDescription": "DRUGS AND DRUGGISTS' SUNDRIES MERCHANT WHOLESALERS",
+    "totalObligated": 64804.03,
+    "awardCount": 3
   },
   {
     "naicsCode": "516210",
@@ -1500,28 +1740,16 @@
     "awardCount": 1
   },
   {
-    "naicsCode": "562211",
-    "naicsDescription": "HAZARDOUS WASTE TREATMENT AND DISPOSAL",
-    "totalObligated": 62012.93,
-    "awardCount": 2
+    "naicsCode": "485113",
+    "naicsDescription": "BUS AND OTHER MOTOR VEHICLE TRANSIT SYSTEMS",
+    "totalObligated": 61149.47,
+    "awardCount": 3
   },
   {
     "naicsCode": "335929",
     "naicsDescription": "OTHER COMMUNICATION AND ENERGY WIRE MANUFACTURING",
     "totalObligated": 60294.95,
     "awardCount": 1
-  },
-  {
-    "naicsCode": "922160",
-    "naicsDescription": "FIRE PROTECTION",
-    "totalObligated": 59391.84,
-    "awardCount": 2
-  },
-  {
-    "naicsCode": "333112",
-    "naicsDescription": "LAWN AND GARDEN TRACTOR AND HOME LAWN AND GARDEN EQUIPMENT MANUFACTURING",
-    "totalObligated": 57445.78,
-    "awardCount": 2
   },
   {
     "naicsCode": "561450",
@@ -1536,16 +1764,34 @@
     "awardCount": 3
   },
   {
+    "naicsCode": "323111",
+    "naicsDescription": "COMMERCIAL PRINTING (EXCEPT SCREEN AND BOOKS)",
+    "totalObligated": 55895,
+    "awardCount": 1
+  },
+  {
+    "naicsCode": "334515",
+    "naicsDescription": "INSTRUMENT MANUFACTURING FOR MEASURING AND TESTING ELECTRICITY AND ELECTRICAL SIGNALS",
+    "totalObligated": 53081.24,
+    "awardCount": 44
+  },
+  {
+    "naicsCode": "311612",
+    "naicsDescription": "MEAT PROCESSED FROM CARCASSES",
+    "totalObligated": 51400,
+    "awardCount": 1
+  },
+  {
     "naicsCode": "333244",
     "naicsDescription": "PRINTING MACHINERY AND EQUIPMENT MANUFACTURING",
     "totalObligated": 49864.27,
     "awardCount": 1
   },
   {
-    "naicsCode": "484220",
-    "naicsDescription": "SPECIALIZED FREIGHT (EXCEPT USED GOODS) TRUCKING, LOCAL",
-    "totalObligated": 49254,
-    "awardCount": 1
+    "naicsCode": "334310",
+    "naicsDescription": "AUDIO AND VIDEO EQUIPMENT MANUFACTURING",
+    "totalObligated": 49714.27,
+    "awardCount": 2
   },
   {
     "naicsCode": "333111",
@@ -1560,10 +1806,10 @@
     "awardCount": 2
   },
   {
-    "naicsCode": "238290",
-    "naicsDescription": "OTHER BUILDING EQUIPMENT CONTRACTORS",
-    "totalObligated": 45000,
-    "awardCount": 2
+    "naicsCode": "322291",
+    "naicsDescription": "SANITARY PAPER PRODUCT MANUFACTURING",
+    "totalObligated": 44562.5,
+    "awardCount": 1
   },
   {
     "naicsCode": "238390",
@@ -1578,16 +1824,16 @@
     "awardCount": 1
   },
   {
-    "naicsCode": "424210",
-    "naicsDescription": "DRUGS AND DRUGGISTS' SUNDRIES MERCHANT WHOLESALERS",
-    "totalObligated": 41376.37,
-    "awardCount": 2
+    "naicsCode": "333241",
+    "naicsDescription": "FOOD PRODUCT MACHINERY MANUFACTURING",
+    "totalObligated": 41985.52,
+    "awardCount": 5
   },
   {
-    "naicsCode": "485113",
-    "naicsDescription": "BUS AND OTHER MOTOR VEHICLE TRANSIT SYSTEMS",
-    "totalObligated": 39409.47,
-    "awardCount": 2
+    "naicsCode": "332992",
+    "naicsDescription": "SMALL ARMS AMMUNITION MANUFACTURING",
+    "totalObligated": 40861.4,
+    "awardCount": 1
   },
   {
     "naicsCode": "322120",
@@ -1596,10 +1842,22 @@
     "awardCount": 1
   },
   {
+    "naicsCode": "323113",
+    "naicsDescription": "COMMERCIAL SCREEN PRINTING",
+    "totalObligated": 37785.79,
+    "awardCount": 4
+  },
+  {
     "naicsCode": "485111",
     "naicsDescription": "MIXED MODE TRANSIT SYSTEMS",
     "totalObligated": 37128,
     "awardCount": 1
+  },
+  {
+    "naicsCode": "333315",
+    "naicsDescription": "PHOTOGRAPHIC AND PHOTOCOPYING EQUIPMENT MANUFACTURING",
+    "totalObligated": 36703.41,
+    "awardCount": 3
   },
   {
     "naicsCode": "333994",
@@ -1608,16 +1866,10 @@
     "awardCount": 1
   },
   {
-    "naicsCode": "621999",
-    "naicsDescription": "ALL OTHER MISCELLANEOUS AMBULATORY HEALTH CARE SERVICES",
-    "totalObligated": 35075,
+    "naicsCode": "624230",
+    "naicsDescription": "EMERGENCY AND OTHER RELIEF SERVICES",
+    "totalObligated": 35627.19,
     "awardCount": 2
-  },
-  {
-    "naicsCode": "323113",
-    "naicsDescription": "COMMERCIAL SCREEN PRINTING",
-    "totalObligated": 34233.79,
-    "awardCount": 3
   },
   {
     "naicsCode": "334419",
@@ -1644,12 +1896,6 @@
     "awardCount": 2
   },
   {
-    "naicsCode": "326140",
-    "naicsDescription": "POLYSTYRENE FOAM PRODUCT MANUFACTURING",
-    "totalObligated": 31465.84,
-    "awardCount": 2
-  },
-  {
     "naicsCode": "926110",
     "naicsDescription": "ADMINISTRATION OF GENERAL ECONOMIC PROGRAMS",
     "totalObligated": 30889,
@@ -1662,46 +1908,34 @@
     "awardCount": 1
   },
   {
+    "naicsCode": "518111",
+    "naicsDescription": "INTERNET SERVICE PROVIDERS",
+    "totalObligated": 27819.24,
+    "awardCount": 1
+  },
+  {
+    "naicsCode": "517112",
+    "naicsDescription": "WIRELESS TELECOMMUNICATIONS CARRIERS (EXCEPT SATELLITE)",
+    "totalObligated": 27268.7,
+    "awardCount": 3
+  },
+  {
     "naicsCode": "311119",
     "naicsDescription": "OTHER ANIMAL FOOD MANUFACTURING",
     "totalObligated": 26890,
     "awardCount": 1
   },
   {
-    "naicsCode": "333315",
-    "naicsDescription": "PHOTOGRAPHIC AND PHOTOCOPYING EQUIPMENT MANUFACTURING",
-    "totalObligated": 26275.41,
-    "awardCount": 2
-  },
-  {
-    "naicsCode": "519190",
-    "naicsDescription": "ALL OTHER INFORMATION SERVICES",
-    "totalObligated": 25624,
-    "awardCount": 2
-  },
-  {
-    "naicsCode": "322230",
-    "naicsDescription": "STATIONERY PRODUCT MANUFACTURING",
-    "totalObligated": 25196.75,
-    "awardCount": 72
-  },
-  {
-    "naicsCode": "517112",
-    "naicsDescription": "WIRELESS TELECOMMUNICATIONS CARRIERS (EXCEPT SATELLITE)",
-    "totalObligated": 25066.32,
-    "awardCount": 2
+    "naicsCode": "333912",
+    "naicsDescription": "AIR AND GAS COMPRESSOR MANUFACTURING",
+    "totalObligated": 25206.2,
+    "awardCount": 1
   },
   {
     "naicsCode": "623210",
     "naicsDescription": "RESIDENTIAL INTELLECTUAL AND DEVELOPMENTAL DISABILITY FACILITIES",
     "totalObligated": 25000,
     "awardCount": 1
-  },
-  {
-    "naicsCode": "333241",
-    "naicsDescription": "FOOD PRODUCT MACHINERY MANUFACTURING",
-    "totalObligated": 24268.02,
-    "awardCount": 2
   },
   {
     "naicsCode": "531320",
@@ -1713,6 +1947,12 @@
     "naicsCode": "327215",
     "naicsDescription": "GLASS PRODUCT MANUFACTURING MADE OF PURCHASED GLASS",
     "totalObligated": 23400,
+    "awardCount": 1
+  },
+  {
+    "naicsCode": "423410",
+    "naicsDescription": "PHOTOGRAPHIC EQUIPMENT AND SUPPLIES MERCHANT WHOLESALERS",
+    "totalObligated": 23279.28,
     "awardCount": 1
   },
   {
@@ -1728,22 +1968,16 @@
     "awardCount": 1
   },
   {
-    "naicsCode": "524292",
-    "naicsDescription": "PHARMACY BENEFIT MANAGEMENT AND OTHER THIRD PARTY ADMINISTRATION OF INSURANCE AND PENSION FUNDS",
-    "totalObligated": 22661,
-    "awardCount": 1
-  },
-  {
     "naicsCode": "423840",
     "naicsDescription": "INDUSTRIAL SUPPLIES MERCHANT WHOLESALERS",
     "totalObligated": 21473.4,
     "awardCount": 1
   },
   {
-    "naicsCode": "332216",
-    "naicsDescription": "SAW BLADE AND HANDTOOL MANUFACTURING",
-    "totalObligated": 21179.8,
-    "awardCount": 49
+    "naicsCode": "314999",
+    "naicsDescription": "ALL OTHER MISCELLANEOUS TEXTILE PRODUCT MILLS",
+    "totalObligated": 20840.8,
+    "awardCount": 20
   },
   {
     "naicsCode": "811198",
@@ -1782,10 +2016,10 @@
     "awardCount": 1
   },
   {
-    "naicsCode": "314999",
-    "naicsDescription": "ALL OTHER MISCELLANEOUS TEXTILE PRODUCT MILLS",
-    "totalObligated": 18562.87,
-    "awardCount": 11
+    "naicsCode": "441330",
+    "naicsDescription": "AUTOMOTIVE PARTS AND ACCESSORIES RETAILERS",
+    "totalObligated": 18778.09,
+    "awardCount": 2
   },
   {
     "naicsCode": "335910",
@@ -1794,10 +2028,22 @@
     "awardCount": 2
   },
   {
+    "naicsCode": "481212",
+    "naicsDescription": "NONSCHEDULED CHARTERED FREIGHT AIR TRANSPORTATION",
+    "totalObligated": 17640,
+    "awardCount": 1
+  },
+  {
     "naicsCode": "513130",
     "naicsDescription": "BOOK PUBLISHERS",
     "totalObligated": 17582.28,
     "awardCount": 1
+  },
+  {
+    "naicsCode": "325612",
+    "naicsDescription": "POLISH AND OTHER SANITATION GOOD MANUFACTURING",
+    "totalObligated": 16122.96,
+    "awardCount": 27
   },
   {
     "naicsCode": "326299",
@@ -1806,10 +2052,10 @@
     "awardCount": 6
   },
   {
-    "naicsCode": "532420",
-    "naicsDescription": "OFFICE MACHINERY AND EQUIPMENT RENTAL AND LEASING",
-    "totalObligated": 12665,
-    "awardCount": 2
+    "naicsCode": "333318",
+    "naicsDescription": "OTHER COMMERCIAL AND SERVICE INDUSTRY MACHINERY MANUFACTURING",
+    "totalObligated": 12823.5,
+    "awardCount": 1
   },
   {
     "naicsCode": "811490",
@@ -1821,12 +2067,30 @@
     "naicsCode": "238320",
     "naicsDescription": "PAINTING AND WALL COVERING CONTRACTORS",
     "totalObligated": 12057.64,
-    "awardCount": 1
+    "awardCount": 2
   },
   {
     "naicsCode": "483211",
     "naicsDescription": "INLAND WATER FREIGHT TRANSPORTATION",
     "totalObligated": 12000,
+    "awardCount": 1
+  },
+  {
+    "naicsCode": "921130",
+    "naicsDescription": "PUBLIC FINANCE ACTIVITIES",
+    "totalObligated": 10576.5,
+    "awardCount": 2
+  },
+  {
+    "naicsCode": "812210",
+    "naicsDescription": "FUNERAL HOMES AND FUNERAL SERVICES",
+    "totalObligated": 9752.08,
+    "awardCount": 1
+  },
+  {
+    "naicsCode": "531130",
+    "naicsDescription": "LESSORS OF MINIWAREHOUSES AND SELF-STORAGE UNITS",
+    "totalObligated": 9540,
     "awardCount": 1
   },
   {
@@ -1836,16 +2100,16 @@
     "awardCount": 1
   },
   {
+    "naicsCode": "713940",
+    "naicsDescription": "FITNESS AND RECREATIONAL SPORTS CENTERS",
+    "totalObligated": 9357,
+    "awardCount": 1
+  },
+  {
     "naicsCode": "321999",
     "naicsDescription": "ALL OTHER MISCELLANEOUS WOOD PRODUCT MANUFACTURING",
     "totalObligated": 9323.72,
     "awardCount": 81
-  },
-  {
-    "naicsCode": "921130",
-    "naicsDescription": "PUBLIC FINANCE ACTIVITIES",
-    "totalObligated": 9103.2,
-    "awardCount": 1
   },
   {
     "naicsCode": "212393",
@@ -1860,6 +2124,12 @@
     "awardCount": 2
   },
   {
+    "naicsCode": "334112",
+    "naicsDescription": "COMPUTER STORAGE DEVICE MANUFACTURING",
+    "totalObligated": 6720,
+    "awardCount": 1
+  },
+  {
     "naicsCode": "423720",
     "naicsDescription": "PLUMBING AND HEATING EQUIPMENT AND SUPPLIES (HYDRONICS) MERCHANT WHOLESALERS",
     "totalObligated": 6348,
@@ -1872,15 +2142,21 @@
     "awardCount": 1
   },
   {
-    "naicsCode": "326111",
-    "naicsDescription": "PLASTICS BAG MANUFACTURING",
-    "totalObligated": 5700.98,
-    "awardCount": 15
+    "naicsCode": "336212",
+    "naicsDescription": "TRUCK TRAILER MANUFACTURING",
+    "totalObligated": 5975,
+    "awardCount": 1
   },
   {
     "naicsCode": "322211",
     "naicsDescription": "CORRUGATED AND SOLID FIBER BOX MANUFACTURING",
     "totalObligated": 5374.37,
+    "awardCount": 4
+  },
+  {
+    "naicsCode": "333993",
+    "naicsDescription": "PACKAGING MACHINERY MANUFACTURING",
+    "totalObligated": 5335.36,
     "awardCount": 4
   },
   {
@@ -1896,28 +2172,28 @@
     "awardCount": 1
   },
   {
-    "naicsCode": "333993",
-    "naicsDescription": "PACKAGING MACHINERY MANUFACTURING",
-    "totalObligated": 4422.7,
-    "awardCount": 4
-  },
-  {
     "naicsCode": "325998",
     "naicsDescription": "ALL OTHER MISCELLANEOUS CHEMICAL PRODUCT AND PREPARATION MANUFACTURING",
     "totalObligated": 3871.25,
     "awardCount": 2
   },
   {
-    "naicsCode": "325612",
-    "naicsDescription": "POLISH AND OTHER SANITATION GOOD MANUFACTURING",
-    "totalObligated": 3743.87,
-    "awardCount": 11
+    "naicsCode": "313110",
+    "naicsDescription": "FIBER, YARN, AND THREAD MILLS",
+    "totalObligated": 3845.75,
+    "awardCount": 5
   },
   {
     "naicsCode": "332993",
     "naicsDescription": "AMMUNITION (EXCEPT SMALL ARMS) MANUFACTURING",
     "totalObligated": 3538,
     "awardCount": 1
+  },
+  {
+    "naicsCode": "332439",
+    "naicsDescription": "OTHER METAL CONTAINER MANUFACTURING",
+    "totalObligated": 3502.5,
+    "awardCount": 34
   },
   {
     "naicsCode": "923130",
@@ -1932,6 +2208,12 @@
     "awardCount": 1
   },
   {
+    "naicsCode": "312112",
+    "naicsDescription": "BOTTLED WATER MANUFACTURING",
+    "totalObligated": 2616.53,
+    "awardCount": 8
+  },
+  {
     "naicsCode": "488410",
     "naicsDescription": "MOTOR VEHICLE TOWING",
     "totalObligated": 2525,
@@ -1940,20 +2222,14 @@
   {
     "naicsCode": "423830",
     "naicsDescription": "INDUSTRIAL MACHINERY AND EQUIPMENT MERCHANT WHOLESALERS",
-    "totalObligated": 1801.6,
-    "awardCount": 1
+    "totalObligated": 2143.75,
+    "awardCount": 2
   },
   {
-    "naicsCode": "339116",
-    "naicsDescription": "DENTAL LABORATORIES",
-    "totalObligated": 1682.49,
-    "awardCount": 4
-  },
-  {
-    "naicsCode": "313110",
-    "naicsDescription": "FIBER, YARN, AND THREAD MILLS",
-    "totalObligated": 1570.75,
-    "awardCount": 4
+    "naicsCode": "326150",
+    "naicsDescription": "URETHANE AND OTHER FOAM PRODUCT (EXCEPT POLYSTYRENE) MANUFACTURING",
+    "totalObligated": 1501.69,
+    "awardCount": 2
   },
   {
     "naicsCode": "424720",
@@ -1980,27 +2256,9 @@
     "awardCount": 1
   },
   {
-    "naicsCode": "312112",
-    "naicsDescription": "BOTTLED WATER MANUFACTURING",
-    "totalObligated": 704.2,
-    "awardCount": 1
-  },
-  {
     "naicsCode": "333313",
     "naicsDescription": "OFFICE MACHINERY MANUFACTURING",
     "totalObligated": 672,
-    "awardCount": 1
-  },
-  {
-    "naicsCode": "812332",
-    "naicsDescription": "INDUSTRIAL LAUNDERERS",
-    "totalObligated": 614.73,
-    "awardCount": 1
-  },
-  {
-    "naicsCode": "326150",
-    "naicsDescription": "URETHANE AND OTHER FOAM PRODUCT (EXCEPT POLYSTYRENE) MANUFACTURING",
-    "totalObligated": 589.94,
     "awardCount": 1
   },
   {
@@ -2013,6 +2271,18 @@
     "naicsCode": "326122",
     "naicsDescription": "PLASTICS PIPE AND PIPE FITTING MANUFACTURING",
     "totalObligated": 424.7,
+    "awardCount": 1
+  },
+  {
+    "naicsCode": "333319",
+    "naicsDescription": "OTHER COMMERCIAL AND SERVICE INDUSTRY MACHINERY MANUFACTURING",
+    "totalObligated": 417.1,
+    "awardCount": 1
+  },
+  {
+    "naicsCode": "335129",
+    "naicsDescription": "OTHER LIGHTING EQUIPMENT MANUFACTURING",
+    "totalObligated": 267.12,
     "awardCount": 1
   },
   {
@@ -2034,6 +2304,18 @@
     "awardCount": 1
   },
   {
+    "naicsCode": "331315",
+    "naicsDescription": "ALUMINUM SHEET, PLATE, AND FOIL MANUFACTURING",
+    "totalObligated": 96.15,
+    "awardCount": 1
+  },
+  {
+    "naicsCode": "423710",
+    "naicsDescription": "HARDWARE MERCHANT WHOLESALERS",
+    "totalObligated": 65.15,
+    "awardCount": 1
+  },
+  {
     "naicsCode": "517211",
     "naicsDescription": "PAGING",
     "totalObligated": 49.13,
@@ -2046,14 +2328,26 @@
     "awardCount": 1
   },
   {
-    "naicsCode": "334515",
-    "naicsDescription": "INSTRUMENT MANUFACTURING FOR MEASURING AND TESTING ELECTRICITY AND ELECTRICAL SIGNALS",
-    "totalObligated": 0,
-    "awardCount": 2
-  },
-  {
     "naicsCode": "424430",
     "naicsDescription": "DAIRY PRODUCT (EXCEPT DRIED OR CANNED) MERCHANT WHOLESALERS",
+    "totalObligated": 0,
+    "awardCount": 1
+  },
+  {
+    "naicsCode": "926130",
+    "naicsDescription": "REGULATION AND ADMINISTRATION OF COMMUNICATIONS, ELECTRIC, GAS, AND OTHER UTILITIES",
+    "totalObligated": 0,
+    "awardCount": 1
+  },
+  {
+    "naicsCode": "333514",
+    "naicsDescription": "SPECIAL DIE AND TOOL, DIE SET, JIG, AND FIXTURE MANUFACTURING",
+    "totalObligated": 0,
+    "awardCount": 1
+  },
+  {
+    "naicsCode": "561599",
+    "naicsDescription": "ALL OTHER TRAVEL ARRANGEMENT AND RESERVATION SERVICES",
     "totalObligated": 0,
     "awardCount": 1
   }
